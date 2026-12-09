@@ -43,14 +43,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '1002'
-ht-degree: 100%
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
+workflow-type: tm+mt
+source-wordcount: '1061'
+ht-degree: 94%
 ---
 # Erkenntnisse in Adobe GenStudio for Performance Marketing
 
 [!DNL Insights] in Adobe GenStudio for Performance Marketing bieten erweiterte Analysen und Erkenntnisse zur Inhaltsleistung, die Ihnen bei datengestützten Entscheidungen helfen können.
+
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, wählen Sie das Projekt aus, dessen Leistung Sie untersuchen möchten. Verwenden Sie in Ansichten im Projektbereich verbundene Konten, die diesem Projekt zugewiesen sind oder die in [!DNL GenStudio for Performance Marketing] verfügbar sind. Überprüfen Sie Berichtsfilter und Datumsbereiche. Zuweisungen von verbundenen Konten gelten sowohl für Insights als auch für Activate. Die Verfügbarkeit der Ansicht kann je nach aktiviertem Erlebnis Ihres Unternehmens variieren. Siehe [Verbundene Konten in Projekten](/help/user-guide/work-with-projects.md#connected-accounts-across-projects).
 
 Über das [!DNL Insights]-Dashboard können Sie Folgendes durchführen:
 
@@ -110,15 +112,15 @@ Jede Ansicht zeigt eine entsprechende Tabelle an, die Sie mithilfe von Keywords,
 
 ### Kampagnen
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Kampagnen ]_](campaigns.md) ist die Standardansicht und zeigt eine Liste der Details aktiver Kampagnen wie Ziele, Budget, Startdatum und Aktivität. Stellen Sie sicher, dass Sie [ein Kanalkonto verbinden](/help/user-guide/connectors/connect-channel.md), damit GenStudio for Performance Marketing Ihre statistischen Daten empfängt.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Kampagnen &#x200B;]_](campaigns.md) ist die Standardansicht und zeigt eine Liste der Details aktiver Kampagnen wie Ziele, Budget, Startdatum und Aktivität. Stellen Sie sicher, dass Sie [ein Kanalkonto verbinden](/help/user-guide/connectors/connect-channel.md), damit GenStudio for Performance Marketing Ihre statistischen Daten empfängt.
 
 ### Veröffentlichte Erlebnisse
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Veröffentlichte Erlebnisdetails ]_](published-experiences.md) konzentriert sich auf die Bewertung der Effektivität eines Erlebnisses. Die Ansicht [!UICONTROL Veröffentlichte Erlebnisse] ermöglicht es Ihnen, die Metriken eines Erlebnisses basierend auf seiner Platzierung innerhalb eines bestimmten Datumsbereichs zu analysieren. Durch Klicken auf einen_[!UICONTROL  Erlebnisnamen ]_können Sie die Leistungsmetriken des Erlebnisses, die Leistung nach Platzierung und die Attribute anzeigen.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Veröffentlichte Erlebnisdetails &#x200B;]_](published-experiences.md) konzentriert sich auf die Bewertung der Effektivität eines Erlebnisses. Die Ansicht [!UICONTROL Veröffentlichte Erlebnisse] ermöglicht es Ihnen, die Metriken eines Erlebnisses basierend auf seiner Platzierung innerhalb eines bestimmten Datumsbereichs zu analysieren. Durch Klicken auf einen&#x200B;_[!UICONTROL &#x200B; Erlebnisnamen &#x200B;]_&#x200B;können Sie die Leistungsmetriken des Erlebnisses, die Leistung nach Platzierung und die Attribute anzeigen.
 
 ### Medien
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Medien ]_](media.md) wurde entwickelt, um Ihnen bei der Analyse der Leistung von Kreativinhalten zu helfen. Sie können Medienattribute identifizieren, die zur Verbesserung einer ausgewählten Metrik beitragen, z. B. Klicks oder Impressions.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Medien &#x200B;]_](media.md) wurde entwickelt, um Ihnen bei der Analyse der Leistung von Kreativinhalten zu helfen. Sie können Medienattribute identifizieren, die zur Verbesserung einer ausgewählten Metrik beitragen, z. B. Klicks oder Impressions.
 
 Durch Klicken auf Medieninhalte erhalten Sie weitere Informationen zur Leistung über verschiedene Anzeigen und Anzeigenplatzierungen hinweg:
 
@@ -130,8 +132,8 @@ In der Ansicht mit den Mediendetails wird auf der linken Seite eine Miniaturansi
 
 _Medienattribute_ helfen bei der Identifizierung von Kreativinhalten anhand charakteristischer Details wie Farbe, Ton, Komposition (z. B. Betreff, Schriftarten, visuelle Elemente) und anderer Schlüsselkomponenten. Attribute sind häufig die am wenigsten gemessenen und analysierten Inhaltsinformationen.
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Attribute ]_](attributes.md) kann Ihnen dabei helfen, zu untersuchen und zu ermitteln, welche Attribute bei bestimmten Zielgruppen, Kanälen und Regionen eine bessere Leistung erzielen, und Sie dabei unterstützen, saisonale Trends hervorzuheben. Mit diesen Erkenntnissen können Sie leistungsstarke Attribute verwenden, um Varianten zu erstellen, eine bestimmte Zielgruppe anzusprechen oder mit verschiedenen Kampagnenstrategien zu experimentieren.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Attribute &#x200B;]_](attributes.md) kann Ihnen dabei helfen, zu untersuchen und zu ermitteln, welche Attribute bei bestimmten Zielgruppen, Kanälen und Regionen eine bessere Leistung erzielen, und Sie dabei unterstützen, saisonale Trends hervorzuheben. Mit diesen Erkenntnissen können Sie leistungsstarke Attribute verwenden, um Varianten zu erstellen, eine bestimmte Zielgruppe anzusprechen oder mit verschiedenen Kampagnenstrategien zu experimentieren.
 
 ### Anzeigen-Tags
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Anzeigen-Tags ]_](ad-tags.md) enthält eine Liste der Anzeigen für das Anzeigenkonto des verbundenen Kanals. Eine_ Anzeige _ist ein Werbe-Asset, das visuelle und interaktive Inhalte enthält, die im Rahmen einer Marketing-Kampagne an eine bestimmte Zielgruppe verteilt werden sollen.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Anzeigen-Tags &#x200B;]_](ad-tags.md) enthält eine Liste der Anzeigen für das Anzeigenkonto des verbundenen Kanals. Eine_ Anzeige _ist ein Werbe-Asset, das visuelle und interaktive Inhalte enthält, die im Rahmen einer Marketing-Kampagne an eine bestimmte Zielgruppe verteilt werden sollen.

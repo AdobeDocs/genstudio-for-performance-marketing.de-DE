@@ -49,20 +49,20 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8565bb7f27db5d641613d56e5767882dcaaf60ae
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 909
-ht-degree: 90%
-
+source-wordcount: '985'
+ht-degree: 78%
 ---
-
 # GenStudio for Performance Marketing [!DNL Create]
 
 GenStudio for Performance Marketing [!DNL Create] nutzt die Leistungsfähigkeit von Adobe GenAI, um Marketing-Experten und verteilte Teams in die Lage zu versetzen, leistungsstarke, markenkonforme Erlebnisse zu schaffen.
 
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, [wählen Sie das Projekt aus](/help/user-guide/work-with-projects.md), bevor Sie Ressourcen auswählen und Inhalte generieren. Vorhandene Entwürfe in der Adobe Express-Arbeitsfläche werden durch die Speichermigration beibehalten. Vorhandene Entwürfe von Erlebnissen, die mit HTML-Vorlagen erstellt wurden, werden nicht beibehalten und sind nach der Speichermigration nicht mehr verfügbar. Um einen zugewiesenen Entwurf auf der Adobe Express-Arbeitsfläche wieder aufzunehmen, verwenden Sie das zugehörige Projekt. Für einen beibehaltenen Entwurf mit der Bezeichnung [!UICONTROL Nicht zugewiesen] siehe [Zuweisen eines vorhandenen Entwurfs zu einem Projekt](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project).
+
 ![Startseite erstellen](/help/assets/create-home.png){width="600" zoomable="yes"}
 
-Die [!DNL Create]-Startseite ist in Kanalabschnitte - _Eigene Medien_, _Bezahlte Medien_ und _Inhalte_ - und einen Abschnitt _Zuletzt_ zuletzt erstellte Entwürfe und veröffentlichte Inhalte unterteilt. Jeder Kanalabschnitt ermöglicht die Erstellung von Inhalten für diesen spezifischen Satz von Kanälen. Gehen Sie beispielsweise zum Abschnitt _Eigene Medien_, um mit der Erstellung einer E-Mail oder eines Banners zu beginnen.
+Die Startseite von [!DNL Create] ist in Kanalabschnitte -_Eigene Medien_, _Bezahlte Medien_ und _Inhalte_ - und einen Abschnitt _Zuletzt verwendet_ für aktuelle Entwürfe und veröffentlichte Inhalte, die Ihnen zur Verfügung stehen, unterteilt. Jeder Kanalabschnitt ermöglicht die Erstellung von Inhalten für diesen spezifischen Satz von Kanälen. Gehen Sie beispielsweise zum Abschnitt _Eigene Medien_, um mit der Erstellung einer E-Mail oder eines Banners zu beginnen.
 
 Mit [!DNL Create] können Sie Inhalte für die folgenden Kanäle generieren:
 
@@ -118,7 +118,7 @@ Editoren und Systemadministratoren haben vollen Zugriff auf [!DNL Create]. Siehe
 
          <a href="/help/user-guide/create/create-meta-ad.md">
 
-         <strong>Erstellen eines Meta Ad-Erlebnisses</strong>
+         <strong>Erstellen eines Meta-Anzeigen-Erlebnisses</strong>
 
          </a>
 
@@ -138,7 +138,7 @@ Editoren und Systemadministratoren haben vollen Zugriff auf [!DNL Create]. Siehe
 
          <a href="/help/user-guide/create/create-linkedin.md">
 
-         <strong>Erstellen eines LinkedIn-Anzeigenerlebnisses</strong>
+         <strong>Erstellen eines LinkedIn-Anzeigen-Erlebnisses</strong>
 
          </a>
 
@@ -158,7 +158,7 @@ Editoren und Systemadministratoren haben vollen Zugriff auf [!DNL Create]. Siehe
 
          <a href="/help/user-guide/create/create-display-ad.md">
 
-         <strong>Erstellen eines Anzeigen-Erlebnisses</strong>
+         <strong>Anzeigen-Erlebnis erstellen</strong>
 
          </a>
 
@@ -178,7 +178,7 @@ Editoren und Systemadministratoren haben vollen Zugriff auf [!DNL Create]. Siehe
 
          <a href="/help/user-guide/create/create-banner-experience.md">
 
-         <strong>Erstellen eines Bannererlebnisses</strong>
+         <strong>Bannererlebnis erstellen</strong>
 
          </a>
 
@@ -198,7 +198,7 @@ Editoren und Systemadministratoren haben vollen Zugriff auf [!DNL Create]. Siehe
 
          <a href="/help/user-guide/create/generate-assets.md">
 
-         <strong>Erstellen von Bildern</strong>
+         <strong>Bilder generieren</strong>
 
          </a>
 

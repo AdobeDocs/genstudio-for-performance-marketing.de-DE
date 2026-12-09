@@ -20,16 +20,17 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '950'
+source-wordcount: '960'
 ht-degree: 0%
 ---
 # Prüfung und Genehmigung anfordern
 
 Sind Sie bereit, Ihre Kollegen zum Überprüfen eines von Ihnen erstellten Assets oder Erlebnisses einzuladen? Sie können Stakeholder einladen, Feedback zu einem Entwurf Ihres Inhalts mit dem letztendlichen Ziel der Genehmigung beizutragen. Nur bestimmte genehmigende Personen können Inhalte genehmigen, aber alle Prüfer können Kommentare hinzufügen und darauf zugreifen.
 
-Wenn Sie ein Asset oder Erlebnis erstellt haben, können Sie andere Personen in der Genehmigungskette Ihres Unternehmens bitten, Ihre Arbeit zu überprüfen und zu kommentieren. Obwohl jedes GenStudio for Performance Marketing-Organisationsmitglied einen Entwurf überprüfen kann, können nur bestimmte genehmigende Personen einen Entwurf kommentieren oder genehmigen.
+Wenn Sie ein Asset oder Erlebnis erstellt haben, können Sie andere Personen in der Genehmigungskette Ihres Unternehmens bitten, Ihre Arbeit zu überprüfen. Bestätigen Sie, dass die vorgesehenen Teilnehmer auf den Entwurf zugreifen und die ihnen zugewiesenen Prüfungsaufgaben ausführen können.
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, überprüfen Sie den Projekt- und Entwurfszugriff der Teilnehmer, bevor Sie eine Überprüfung anfordern. Siehe [Arbeiten mit Projekten](/help/user-guide/work-with-projects.md).
 
 ## Genehmigungsanforderung starten
 
@@ -37,19 +38,19 @@ Nachdem Sie ein Asset oder Erlebnis generiert haben, können Sie dessen Überpr�
 
 **Um eine Überprüfung anzufordern**:
 
-1. Klicken Sie auf **[!UICONTROL Schaltfläche]** Zur Genehmigung senden“ in der oberen Menüleiste der Arbeitsfläche.
+1. Klicken Sie in der oberen Menüleiste der Arbeitsfläche auf die Schaltfläche **[!UICONTROL Zur Genehmigung senden]**.
 
-   Das _Zur Genehmigung senden_ wird geöffnet und identifiziert den Entwurf, für den Sie eine Überprüfung anfordern. Wenn Sie mehrere Varianten generieren, wird die gesamte Arbeitsfläche zur Überprüfung gesendet.
+   Das Popup *Zur Genehmigung senden* wird geöffnet und identifiziert den Entwurf, für den Sie eine Überprüfung anfordern. Wenn Sie mehrere Varianten generieren, wird die gesamte Arbeitsfläche zur Überprüfung gesendet.
 
-1. (Optional) Wählen Sie das Feld _Titel_ aus, um den Entwurfstitel bei Bedarf zu ändern. Die Titel der Entwürfe sollten beschreibend und informativ sein und sich auf das Prüfungsziel konzentrieren.
+1. (Optional) Select verwendet das Feld *Titel*, um den Entwurfstitel bei Bedarf zu ändern. Die Titel der Entwürfe sollten beschreibend und informativ sein und sich auf das Prüfungsziel konzentrieren.
 
    Wenn Sie hier den Titel ändern, wird auch der zugrunde liegende Erlebnistitel Entwurf geändert.
 
-1. Wählen Sie genehmigende Personen und Prüfende Personen aus. Wenn Sie mit der Eingabe beginnen **[!UICONTROL vervollständigt]** Feld „Genehmiger“ automatisch den Benutzernamen der genehmigenden Person aus der Liste der Benutzenden mit der Berechtigung &quot;GenStudio for Performance Marketing anzeigen“ und „genehmigen“.
+1. Genehmigende Personen und Prüfende für Select. Wenn Sie mit der Eingabe beginnen, vervollständigt das Feld **[!UICONTROL Genehmiger]** automatisch den Benutzernamen der genehmigenden Person aus der Liste der Benutzenden mit den Berechtigungen &quot;GenStudio for Performance Marketing anzeigen“ und „genehmigen“.
 
-   Die Schaltfläche **[!UICONTROL Senden]** wird aktiviert, nachdem Sie mindestens einen Namen für die genehmigende Person eingegeben haben.
+   Die Schaltfläche **[!UICONTROL Senden]** ist aktiviert, nachdem Sie mindestens einen Genehmigernamen eingegeben haben.
 
-1. (Optional) Verwenden Sie Kommentare, um zusätzlichen Kontext über die Assets zu kommunizieren, die überprüft werden, und machen Sie auf bestimmte Details und Hinweise aufmerksam. Verwenden Sie `@mentions`, um Mitarbeiter zu taggen und sie über spezifisches Feedback zu informieren.
+1. (Optional) Verwenden Sie Kommentare, um zusätzlichen Kontext über die Assets zu kommunizieren, die überprüft werden, und machen Sie auf bestimmte Details und Hinweise aufmerksam. Verwenden Sie `@mentions`, um Mitwirkende zu taggen und sie über spezifisches Feedback zu informieren.
 
 1. Klicken Sie auf **[!UICONTROL Senden]**.
 
@@ -57,7 +58,7 @@ Nachdem Sie ein Asset oder Erlebnis generiert haben, können Sie dessen Überpr�
 
 ## Validierungs-Panel
 
-Das _Validierungs_ Bedienfeld enthält aktuelle Statusinformationen zum Prüfungs-Workflow, sobald Sie eine Genehmigungsanfrage starten. In diesem Bedienfeld haben Sie folgende Möglichkeiten:
+Das Bedienfeld *Genehmigung* enthält aktuelle Statusinformationen zum Prüfungs-Workflow, sobald Sie eine Genehmigungsanfrage starten. In diesem Bedienfeld haben Sie folgende Möglichkeiten:
 
 * Prüfungsteilnehmer hinzufügen oder entfernen.
 * Hinzufügen oder Ändern einer Nachricht für Reviewer.
@@ -72,57 +73,57 @@ Workfront Proof bietet Inhaltseditoren zwei Hauptoptionen zum Initiieren einer �
 
 * **Manuelle Einladungen**: Laden Sie einzelne genehmigende Personen und Prüfer direkt zur Teilnahme am Proofing-Prozess ein. Diese Methode bietet Flexibilität bei der Arbeit an einmaligen Reviews.
 
-* **Vorlagen für Korrekturabzugsgenehmigungen**: Verwenden Sie vordefinierte Vorlagen, die eine Liste von Prüfern und optional strukturierte Genehmigungsphasen enthalten. Diese Vorlagen werden von Ihrem Workfront Proof-Administrator in einem bestimmten Workfront-Projekt erstellt und verwaltet. Vorlagen helfen, den Prüfungsprozess zu standardisieren und die Konsistenz zwischen Teams und Inhaltstypen sicherzustellen.
+* **Korrekturabzugs-Genehmigungsvorlagen**: Verwenden Sie vordefinierte Vorlagen, die eine Liste von Prüfern und optional strukturierte Genehmigungsphasen enthalten. Diese Vorlagen werden von Ihrem Workfront Proof-Administrator in einem bestimmten Workfront-Projekt erstellt und verwaltet. Vorlagen helfen, den Prüfungsprozess zu standardisieren und die Konsistenz zwischen Teams und Inhaltstypen sicherzustellen.
 
-**So starten Sie einen Prüfungszyklus, indem Sie die Teilnehmer manuell einladen**:
+**Starten eines Prüfungszyklus durch manuelles Einladen der Teilnehmer**:
 
-1. Klicken Sie **[!UICONTROL der]** auf „Genehmigung anfordern“.
+1. Klicken Sie auf der Arbeitsfläche auf **[!UICONTROL Genehmigung anfordern]**.
 
-   Das _Genehmigung anfordern_ Popup wird geöffnet.
+   Das Popup-Fenster *Genehmigung anfordern* wird geöffnet.
 
-1. (Optional) Fügen Sie im Feld „Titel“ einen **[!UICONTROL für Ihre]** hinzu.
+1. (Optional) Fügen Sie im Feld **[!UICONTROL Titel]** einen Titel für Ihre Überprüfungsanfrage hinzu.
 
-1. Wählen Sie **[!UICONTROL Personen einladen]** aus.
+1. Select **[!UICONTROL Personen einladen]**.
 
-1. Geben Sie entweder den Benutzernamen oder die E-Mail-Adresse des Teilnehmers in das Feld **[!UICONTROL Namen oder E-Mails hinzufügen]** ein.
+1. Geben Sie entweder den Teilnehmer-Benutzernamen oder die E-Mail-Adresse in das Feld **[!UICONTROL Namen hinzufügen oder E-Mails]** ein.
 
    Bei der Eingabe von Text werden die Namen der Organisationsmitglieder als Optionen angezeigt.
 
-1. Wählen Sie den Namen eines Teilnehmers und dann seine Rolle aus: Genehmiger oder Prüfer. Standardmäßig wird Teilnehmern die Rolle Genehmiger zugewiesen.
+1. Select nimmt einen Teilnehmernamen an und wählt dann seine Rolle aus: Genehmiger oder Prüfer. Standardmäßig wird Teilnehmern die Rolle Genehmiger zugewiesen.
 
-1. (Optional) Weisen **[!UICONTROL unter „Einstellungen]** ein Fälligkeitsdatum für eine Überprüfungsentscheidung zu. Dieses Datum wird nicht erzwungen, erinnert Prüfer jedoch an den erwarteten Zeitrahmen.
+1. (Optional) Weisen Sie unter **[!UICONTROL Einstellungen]** ein Fälligkeitsdatum für eine Überprüfungsentscheidung zu. Dieses Datum wird nicht erzwungen, erinnert Prüfer jedoch an den erwarteten Zeitrahmen.
 
 1. (Optional) Fügen Sie eine informative Nachricht hinzu, die den Kontext für Reviewer bereitstellt.
 
-1. Klicken Sie **[!UICONTROL Senden]** wenn Sie bereit sind, die Genehmigungsanfrage zu starten.
+1. Klicken Sie auf **[!UICONTROL Senden]**, wenn Sie bereit sind, die Genehmigungsanfrage zu starten.
 
    Alle Prüfungsteilnehmer werden per E-Mail darüber informiert, dass ihnen eine Prüfaufgabe zugewiesen wurde.
 
-**So starten Sie eine Überprüfung mithilfe einer Genehmigungsvorlage**:
+**So starten Sie eine Überprüfung mithilfe einer Validierungsvorlage**:
 
-1. Klicken Sie **[!UICONTROL der]** auf „Genehmigung anfordern“.
+1. Klicken Sie auf der Arbeitsfläche auf **[!UICONTROL Genehmigung anfordern]**.
 
-   Das _Genehmigung anfordern_ Popup wird geöffnet.
+   Das Popup-Fenster *Genehmigung anfordern* wird geöffnet.
 
-1. (Optional) Fügen Sie im Feld „Titel“ einen **[!UICONTROL für Ihre]** hinzu.
+1. (Optional) Fügen Sie im Feld **[!UICONTROL Titel]** einen Titel für Ihre Überprüfungsanfrage hinzu.
 
-1. Wählen Sie ein Workfront Proof-Projekt aus **[!UICONTROL Dropdown]** Menü „Projekt“ aus.
+1. Select ein Workfront Proof-Projekt aus dem Dropdown-Menü **[!UICONTROL Projekt]**.
 
-1. Wählen Sie eine Vorlage aus **[!UICONTROL Dropdown-Menü]** Vorlage verwenden“ aus.
+1. Select erstellt eine Vorlage aus dem Dropdown-Menü **[!UICONTROL Vorlage verwenden]**.
 
-   Das _Genehmigung anfordern_ Popup wird geöffnet und zeigt vordefinierte Teilnehmer und Prüfungsphasen an. Workfront Proof-Administratoren erstellen Validierungsvorlagen und weisen sie Workfront-Projekten zu. Das ausgewählte Projekt bestimmt sowohl die Optionen Ihrer Vorlage als auch die Felder, die im Popup _Genehmigung anfordern_ angezeigt werden.
+   Das Popup *Genehmigung anfordern* wird geöffnet. Es zeigt vordefinierte Teilnehmer und Prüfungsphasen an. Workfront Proof-Administratoren erstellen Validierungsvorlagen und weisen sie Workfront-Projekten zu. Das ausgewählte Projekt bestimmt sowohl die Optionen Ihrer Vorlage als auch die Felder, die im Popup *Genehmigung anfordern* angezeigt werden.
 
 1. (Optional) Sie können die Vorlage zur Verwendung in diesem bestimmten Genehmigungs-Workflow bearbeiten.
 
-1. (Optional) Weisen **[!UICONTROL unter „Einstellungen]** ein Fälligkeitsdatum für eine Überprüfungsentscheidung zu. Dieses Datum wird nicht erzwungen, erinnert Prüfer jedoch an den erwarteten Zeitrahmen.
+1. (Optional) Weisen Sie unter **[!UICONTROL Einstellungen]** ein Fälligkeitsdatum für eine Überprüfungsentscheidung zu. Dieses Datum wird nicht erzwungen, erinnert Prüfer jedoch an den erwarteten Zeitrahmen.
 
-1. (Optional) Fügen Sie eine informative Nachricht hinzu, die den Kontext für Reviewer bereitstellt. Verwenden Sie `@mentions`, um Mitarbeiter zu taggen und sie über spezifisches Feedback zu informieren.
+1. (Optional) Fügen Sie eine informative Nachricht hinzu, die den Kontext für Reviewer bereitstellt. Verwenden Sie `@mentions`, um Mitwirkende zu taggen und sie über spezifisches Feedback zu informieren.
 
-1. Klicken Sie **[!UICONTROL Senden]** wenn Sie bereit sind, die Genehmigungsanfrage zu starten.
+1. Klicken Sie auf **[!UICONTROL Senden]**, wenn Sie bereit sind, die Genehmigungsanfrage zu starten.
 
 ## Auf Prüfungskommentare zugreifen
 
-* Klicken Sie **[!UICONTROL Kommentare in Workfront anzeigen]**.
+* Klicken Sie auf **[!UICONTROL Kommentare in Workfront anzeigen]**.
 
   [!DNL Proofing Viewer] zeigt den Korrekturabzug mit allen Kommentaren an, die rechts neben dem Inhalt des Korrekturabzugs aufgeführt sind. Wenn mehrere Kommentare vorhanden sind, können Sie in der Liste durch Klicken auf die Navigationspfeile oben rechts navigieren. Klicken Sie auf einen Kommentar, um zum entsprechenden Abschnitt des Korrekturabzugs zu navigieren.
 
@@ -130,15 +131,15 @@ Workfront Proof bietet Inhaltseditoren zwei Hauptoptionen zum Initiieren einer �
 
 Überprüfungs- und Genehmigungszyklen sind iterativ. Reviewer schlagen Änderungen vor und Ersteller von Inhalten überarbeiten diese auf der Grundlage von Feedback. Reviewer können dann eine weitere Überprüfung anfordern, bevor die Inhalte endgültig genehmigt und genehmigt werden.
 
-**So fordern Sie eine neue Genehmigung an**:
+**Neue Genehmigung anfordern**:
 
-1. Klicken Sie auf **[!UICONTROL Schaltfläche Neue Genehmigung anfordern]** oben rechts auf der Arbeitsfläche.
+1. Klicken Sie oben rechts auf der Arbeitsfläche auf die Schaltfläche **[!UICONTROL Neue Genehmigung anfordern]**.
 
-   Das Popup _Neue Genehmigung anfordern_ wird geöffnet und zeigt dieselben Felder wie das Popup _Genehmigung anfordern_ an. Der Status jeder Phase wird angezeigt (ausstehend oder noch nicht gestartet).
+   Das Popup *Neue Genehmigung anfordern* wird geöffnet und zeigt dieselben Felder an wie das Popup *Genehmigung anfordern*. Der Status jeder Phase wird angezeigt (ausstehend oder noch nicht gestartet).
 
 1. (Optional) Laden Sie neue Validierungsverantwortliche ein oder löschen Sie aktuell zugewiesene.
 
-1. (Optional) Bearbeiten Sie unter _Einstellungen_ das Fälligkeitsdatum oder fügen Sie eine Nachricht hinzu.
+1. (Optional) Bearbeiten Sie unter *Einstellungen* das Fälligkeitsdatum oder fügen Sie eine Nachricht hinzu.
 
 1. Klicken Sie auf **[!UICONTROL Senden]**.
 

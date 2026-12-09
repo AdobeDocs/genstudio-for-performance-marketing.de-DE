@@ -38,22 +38,24 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1696'
 ht-degree: 2%
 ---
 # Arbeiten mit Vorlagen
 
-GenStudio for Performance Marketing ermöglicht es Inhaltserstellern, konsistente markeninterne Marketing-Inhalte schnell mithilfe von _Vorlagen_ zu erstellen. Eine Vorlage reduziert den Zeit- und Arbeitsaufwand für die Erstellung neuer Inhalte erheblich, indem sie einen Ausgangspunkt bereitstellt, der vorkonfigurierte Layouts und Design-Elemente umfasst. Laden Sie zunächst eine benutzerdefinierte Vorlage in [!DNL Content] hoch oder verwenden Sie eine erste Vorlage in [!DNL Create]. [Einstiegsvorlagen](/help/user-guide/templates/starter-templates.md) bieten eine schnelle Möglichkeit, mit einem Standarddesign zu beginnen, während eine benutzerdefinierte Vorlage es Ihnen ermöglicht, Ihre einzigartigen Designs und Layouts zu verwenden.
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, [wählen Sie Ihr Projekt aus](/help/user-guide/work-with-projects.md) und überprüfen Sie, ob die erforderliche Vorlage verfügbar ist, bevor Sie ein Erlebnis erstellen. Gehen Sie nicht davon aus, dass eine freigegebene Vorlage dem aktiven Projekt gehört oder dass ein Wechsel in ein anderes Projekt die Freigabe ändert.
+
+GenStudio for Performance Marketing ermöglicht es Inhaltserstellern, mit _Vorlagen_ schnell konsistente markeninterne Marketing-Inhalte zu erstellen. Eine Vorlage reduziert den Zeit- und Arbeitsaufwand für die Erstellung neuer Inhalte erheblich, indem sie einen Ausgangspunkt bereitstellt, der vorkonfigurierte Layouts und Design-Elemente umfasst. Laden Sie zunächst eine benutzerdefinierte Vorlage in [!DNL Content] hoch oder verwenden Sie eine Einstiegsvorlage in [!DNL Create]. [Einstiegsvorlagen](/help/user-guide/templates/starter-templates.md) bieten eine schnelle Möglichkeit, mit einem Standarddesign zu beginnen, während Sie mit einer benutzerdefinierten Vorlage Ihre einzigartigen Designs und Layouts verwenden können.
 
 GenStudio for Performance Marketing unterstützt zwar nicht die direkte Erstellung von Vorlagen innerhalb des Programms, aber Sie können Vorlagen einfach mit gängigen Design-Tools wie Adobe InDesign, Illustrator oder Express entwerfen und vorbereiten. Sobald Ihr Design abgeschlossen ist, können Sie es für die Verwendung in GenStudio for Performance Marketing anpassen. Beginnen Sie mit der Verwendung von Vorlagen, indem Sie die folgenden Schritte ausführen:
 
-1. **Vorlage entwerfen**: Verwenden Sie das bevorzugte Design-Tool, um das visuelle Layout Ihrer [Vorlage mit Elementen](#template-elements) wie Preheader, Überschrift, Textkörper, CTA, Bilder und Fußzeile, zu erstellen.
+1. **Vorlage entwerfen**: Verwenden Sie Ihr bevorzugtes Design-Tool, um das visuelle Layout Ihrer [Vorlage mit Elementen](#template-elements) wie Preheader, Überschrift, Hauptteil, CTA, Bildern und Fußzeile zu erstellen.
 
-2. **Codieren Sie Ihre Vorlage**: Konvertieren Sie Ihr Design in HTML und Inline-CSS, um sicherzustellen, dass es auf verschiedenen Geräten sauber und responsiv ist. Beachten Sie die [Richtlinien zur Barrierefreiheit](accessibility-for-templates.md) um Ihre maximal vorgesehene Zielgruppe zu erreichen.
+2. **Vorlage codieren**: Konvertieren Sie Ihr Design in HTML und Inline-CSS, um sicherzustellen, dass es geräteübergreifend sauber und responsiv ist. Beachten Sie die [Richtlinien für Barrierefreiheit](accessibility-for-templates.md), um Ihre maximal vorgesehene Zielgruppe zu erreichen.
 
-3. **Vorbereiten für GenStudio for Performance Marketing**: Passen Sie Ihre HTML-Vorlage mithilfe der Handlebars-Vorlagensprache an. Fügen Sie Platzhalter ein, um anzugeben, wo GenStudio for Performance Marketing Inhalte dynamisch generieren soll. Siehe „Anpassen [&#x200B; Vorlage](customize-template.md) für GenStudio for Performance Marketing.
+3. **Vorbereiten auf GenStudio for Performance Marketing**: Passen Sie Ihre HTML-Vorlage mithilfe der Handlebars-Vorlagensprache an. Fügen Sie Platzhalter ein, um anzugeben, wo GenStudio for Performance Marketing Inhalte dynamisch generieren soll. Siehe [Anpassen einer Vorlage](customize-template.md) für GenStudio for Performance Marketing.
 
 Wenn Sie diese Schritte befolgen, können Sie professionelle und effektive Vorlagen erstellen, die für die Verwendung in GenStudio for Performance Marketing bereit sind, sodass Sie Markeninhalte schnell und effizient erstellen können.
 
@@ -78,64 +80,64 @@ Im Folgenden finden Sie eine Liste der in Vorlagen verwendeten Elemente und eini
 
 >[!TIP]
 >
->Siehe die [erkannten Feldnamen](customize-template.md#recognized-field-names) die GenStudio for Performance Marketing für Vorlagen jedes Kanaltyps unterstützt.
+>Die von GenStudio for Performance Marketing unterstützten [erkannten Feldnamen](customize-template.md#recognized-field-names) für Vorlagen jedes Kanaltyps anzeigen.
 
 ## Vorlage anpassen
 
-Sie [Ihre Vorlage](customize-template.md) zur Verwendung in GenStudio for Performance Marketing anpassen, indem Sie Platzhalter oder Felder für Inhalte einfügen, die die generative KI zum Einfügen von Inhalten verwendet. GenStudio for Performance Marketing erkennt bestimmte Felder, z. B. das `body`, und hält sich an die für die jeweilige Marke konfigurierten Kanalrichtlinien.
+Sie [passen Ihre Vorlage](customize-template.md) für die Verwendung in GenStudio for Performance Marketing an, indem Sie Platzhalter oder Felder für Inhalte einfügen, die die generative KI zum Einfügen von Inhalten verwendet. GenStudio for Performance Marketing erkennt bestimmte Felder, z. B. das Feld `body`, und hält sich an die für die ausgewählte Marke konfigurierten Kanalrichtlinien.
 
 >[!TIP]
 >
->Befolgen Sie [Richtlinien für &#x200B;](accessibility-for-templates.md) Barrierefreiheit[&#x200B; und „Best &#x200B;](/help/user-guide/templates/best-practices-for-templates.md)&quot;, damit Sie mehr Ihrer Audience erreichen und ein optimales Erlebnis bieten können.
+>Befolgen Sie die [Richtlinien für Barrierefreiheit](accessibility-for-templates.md) und [Best Practices](/help/user-guide/templates/best-practices-for-templates.md), damit Sie mehr Ihrer Zielgruppe erreichen und ein optimales Erlebnis bieten können.
 
 ## Verwalten von Vorlagen
 
-Der _[!DNL Templates]_&#x200B;zeigt Ihr Inventar von Vorlagen an, die für die Generierung von Erlebnissen in GenStudio for Performance Marketing angepasst wurden.
+Der _[!DNL Templates]_-Katalog zeigt Ihr Inventar von Vorlagen an, die zum Generieren von Erlebnissen in GenStudio for Performance Marketing angepasst wurden.
 
 ### Vorlagen suchen
 
-Jede [!DNL Content] bietet Filteroptionen, mit denen Sie Ihre Suche nach dem idealen Asset, Erlebnis oder einer Vorlage eingrenzen können. Es gibt Filter, die auf [Richtlinien](/help/user-guide/guidelines/overview.md), [Schlüsselwörtern](../content/asset-details.md#user-defined-metadata) und [Attributkategorien](/help/user-guide/insights/attributes.md#categories) basieren, um Suchergebnisse einzugrenzen.
+Jede [!DNL Content]-Ansicht bietet Filteroptionen, um Ihre Suche nach dem idealen Asset, Erlebnis oder der Vorlage einzugrenzen. Es gibt Filter, die auf [Richtlinien](/help/user-guide/guidelines/overview.md), [Schlüsselwörtern](../content/asset-details.md#user-defined-metadata) und [Attributkategorien](/help/user-guide/insights/attributes.md#categories) basieren, um Suchergebnisse einzugrenzen.
 
 Beispielsweise können Sie eine Vorlage eines bestimmten Kanaltyps oder Seitenverhältnisses suchen, der von Ihnen erstellt wurde:
 
-- **[!UICONTROL Erstellt von]**: begrenzt die Liste _[!UICONTROL Vorlagen]_ so, dass nur die von Ihnen oder einer bestimmten Person erstellten Vorlagen angezeigt werden.
+- **[!UICONTROL Erstellt von]**: Begrenzt die Liste _[!UICONTROL Vorlagen]_, um nur die von Ihnen oder einer bestimmten Person erstellten Vorlagen anzuzeigen.
 - **[!UICONTROL Seitenverhältnis]**: Begrenzt die Liste _[!UICONTROL Vorlagen]_, um Vorlagen anzuzeigen, die für ein bestimmtes Seitenverhältnis entwickelt wurden.
 
 Im Folgenden sehen Sie die Filterung nach Kanaltyp, z. B. E-Mail, Display-Anzeigen, Meta-Anzeigen und LinkedIn-Anzeigen.
 
-![Inhaltsvorlagenliste](/help/assets/content-templates-filter.png "Durchsuchen der LinkedIn-Vorlagen"){width="650" zoomable="yes"}
+![Liste der Inhaltsvorlagen](/help/assets/content-templates-filter.png "LinkedIn-Vorlagen durchsuchen"){width="650" zoomable="yes"}
 
-Die Vorlagensuchfunktion ist bei der Auswahl [!UICONTROL &#x200B; Vorlage für eigene oder bezahlte &#x200B;] während der Erstellung verfügbar. Wenn bestimmte Filteroptionen nicht sichtbar sind, bedeutet dies, dass keine Vorlagen im Repository den entsprechenden Metadatenkriterien entsprechen. Stellen Sie sicher, dass Vorlagen ordnungsgemäß mit Metadaten getaggt sind, damit sie über diese Filter auffindbar sind.
+Die Vorlagensuchfunktion ist während der [!UICONTROL Erstellung] verfügbar, wenn eine Vorlage für eigene oder bezahlte Medien ausgewählt wird. Wenn bestimmte Filteroptionen nicht sichtbar sind, bedeutet dies, dass keine Vorlagen im Repository den entsprechenden Metadatenkriterien entsprechen. Stellen Sie sicher, dass Vorlagen ordnungsgemäß mit Metadaten getaggt sind, damit sie über diese Filter auffindbar sind.
 
 ### Vorlage hinzufügen
 
-Bevor Sie eine Vorlage hochladen, stellen Sie sicher, dass sie vollständig vorbereitet und für die Verwendung in GenStudio for Performance Marketing bereit ist, indem Sie die Anleitung in [Anpassen von Vorlagen](customize-template.md) befolgen.
+Bevor Sie eine Vorlage hochladen, stellen Sie sicher, dass sie vollständig vorbereitet und für die Verwendung in GenStudio for Performance Marketing bereit ist, indem Sie die Anleitungen in [Anpassen von Vorlagen](customize-template.md) befolgen.
 
-**So fügen Sie eine Vorlage**:
+**So fügen Sie eine Vorlage hinzu**:
 
-1. Wählen Sie in _[!DNL Content]_&#x200B;in der oberen Leiste den **&#x200B;**&#x200B;HTML-Vorlagen&rbrace; aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL HTML-Vorlagen]**&#x200B;in der oberen Leiste aus.
 
 1. Klicken Sie auf **[!UICONTROL + Vorlage hinzufügen]**.
 
-1. Wählen _[!UICONTROL im Bereich „Genehmigte Vorlage hinzufügen]_ den Vorlagentyp aus. Suchen Sie dann nach der HTML-Vorlagendatei oder ziehen Sie die HTML-Vorlagendatei in den Ablagebereich. Klicken Sie auf **[!UICONTROL Weiter]**.
+1. Wählen Sie im Bereich _[!UICONTROL Genehmigte Vorlage hinzufügen]_ den Vorlagentyp aus. Suchen Sie dann nach der HTML-Vorlagendatei oder ziehen Sie die HTML-Vorlagendatei in den Ablagebereich. Klicken Sie auf **[!UICONTROL Weiter]**.
 
    ![Vorlagentypen im Fensterbereich](/help/assets/template-choose-type.png){width="500" zoomable="yes"}
 
-1. Überprüfen Sie _[!UICONTROL Bereich „Erkannte]_ überprüfen“ die Felder. Vergewissern Sie sich, dass Sie die richtige Vorlage verwenden und dass alle Details erwartungsgemäß sind.
+1. Überprüfen Sie im Bereich _[!UICONTROL Erkannte Felder überprüfen]_ die Felder. Vergewissern Sie sich, dass Sie die richtige Vorlage verwenden und dass alle Details erwartungsgemäß sind.
 
    >[!TIP]
    >
-   >Wenn die Details in der Vorlage nicht korrekt sind, klicken Sie auf **[!UICONTROL Zurück]** und kehren Sie zum vorherigen Schritt zurück. Laden Sie die korrigierte Vorlagendatei hoch. Oder verwenden Sie den [Vorlagen-Code](/help/user-guide/templates/code-editor.md)Editor, um einfache Korrekturen vorzunehmen.
+   >Wenn die Details in der Vorlage nicht korrekt sind, klicken Sie auf **[!UICONTROL Zurück]** und kehren Sie zum vorherigen Schritt zurück. Laden Sie die korrigierte Vorlagendatei hoch. Oder verwenden Sie den [Vorlagen-Code-Editor](/help/user-guide/templates/code-editor.md), um einfache Korrekturen vorzunehmen.
 
-1. Überprüfen Sie die automatisch erkannten Felder. In der Vorschau-/Code-Ansicht mit zwei Bereichen zeigt das linke Bedienfeld eine Live-Vorschau der Vorlage mit farblich hervorgehobenen erkannten Bereichen an.In der rechten Seitenleiste wird die Feldliste aller erkannten Felder mit dem aktuellen Slot-Status angezeigt. Felder werden mit Handlebars-Notation versehen (z. B. `{{headline}}`, `{{body}}`, `{{image}}`), die auf der Registerkarte „Code“ sichtbar ist.
+1. Überprüfen Sie die automatisch erkannten Felder. In der Vorschau-/Code-Ansicht mit zwei Bereichen zeigt das linke Bedienfeld eine Live-Vorschau der Vorlage mit farblich hervorgehobenen erkannten Bereichen an.In der rechten Seitenleiste wird die Feldliste aller erkannten Felder mit dem aktuellen Slot-Status angezeigt. Felder werden mit Handlebars-Notation versehen (z. B. `{{headline}}`, `{{body}}`, `{{image}}`), die in der Registerkarte „Code“ sichtbar ist.
 
    Beispielvorschau für eine E-Mail-Vorlage:
 
-   ![Vorschau der Felder erkannt](/help/assets/template-detected-fields.png){width="650" zoomable="yes"}
+   ![Vorschaufelder erkannt](/help/assets/template-detected-fields.png){width="650" zoomable="yes"}
 
-1. Wenn ein Bereich nicht automatisch erkannt wurde, bewegen Sie den Mauszeiger im Vorschaubereich darüber, um die Funktion **Mauszeiger zu Tag** anzuzeigen. Klicken Sie, um ein Handlebars-Tag zuzuweisen und den richtigen Steckplatzstatus festzulegen.
+1. Wenn ein Bereich nicht automatisch erkannt wurde, bewegen Sie den Mauszeiger im Vorschaubereich darüber, um die Funktion **Mauszeiger auf Tag** anzuzeigen. Klicken Sie, um ein Handlebars-Tag zuzuweisen und den richtigen Steckplatzstatus festzulegen.
 
-   ![Hover-to-Tag-Funktion mit Slot-Status für ein Logo-Feld](/help/assets/template-slot-state.png){width="500" zoomable="yes"}
+   ![Mauszeiger-zu-Tag-Funktion mit Slot-Status für ein Logo-Feld](/help/assets/template-slot-state.png){width="500" zoomable="yes"}
 
    >[!TIP]
    >
@@ -148,11 +150,11 @@ Bevor Sie eine Vorlage hochladen, stellen Sie sicher, dass sie vollständig vorb
    > | **Sonstige (bearbeitbar)** | KI generiert zur Laufzeit Inhalte für dieses Feld oder ermöglicht die manuelle Bearbeitung eines benutzerdefinierten Felds. | Überschriften, Textkörper, CTAs - überall dort, wo KI-Variation gewünscht ist. Oder benutzerdefinierte Felder für die manuelle Bearbeitung oder den Austausch von Inhaltsfragmenten. |
    > | **Behoben** | Feld kann weder von KI noch von Benutzern geändert werden. | Rechtliche Hinweise, regulatorische Fußnoten, Abmelde-Links. |
 
-1. Alternativ dazu können Sie die HTML manuell in der Registerkarte Code bearbeiten und auf die Schaltfläche **[!UICONTROL Felder automatisch erkennen]** klicken, um die Erkennung erneut auszuführen und die Feldliste zu aktualisieren.
+1. Alternativ dazu können Sie die HTML manuell in der Registerkarte „Code“ bearbeiten und auf die Schaltfläche **[!UICONTROL Felder automatisch erkennen]** klicken, um die Erkennung erneut auszuführen und die Feldliste zu aktualisieren.
 
-1. Klicken Sie **[!UICONTROL Weiter]** wenn Sie mit der Vorlagenvorschau zufrieden sind.
+1. Klicken Sie auf **[!UICONTROL Weiter]**, wenn Sie mit der Vorlagenvorschau zufrieden sind.
 
-1. Benennen _[!UICONTROL unter „Vorlagendetails angeben und hochladen]_ Ihre Vorlage und wählen Sie einen **[!UICONTROL Kanal]** Typ aus.
+1. Geben Sie in _[!UICONTROL Vorlagendetails ein und laden Sie]_ hoch, benennen Sie Ihre Vorlage und wählen Sie einen **[!UICONTROL Kanal]**-Typ aus.
 
    Vorlagenname und Kanaltyp sind erforderlich. Zusätzliche Anforderungen können Folgendes umfassen:
 
@@ -169,11 +171,11 @@ Vorlagen können statische Dateien wie Symbole oder Logos enthalten. [Statischer
 
 **Aktualisieren der Vorlage**:
 
-1. Wählen Sie _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Vorlagen]**&#x200B;aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Vorlagen]**&#x200B;aus.
 
 2. Klicken Sie auf eine Vorlage, um eine vollständige Ansicht und eine Liste der Details anzuzeigen.
 
-3. Klicken **[!UICONTROL oben rechts auf]** Aktualisieren“ (kreisende Pfeile), um eine Aktualisierung aller in der Vorlage verwendeten Assets durchzuführen.
+3. Klicken Sie oben rechts auf **[!UICONTROL Aktualisieren]** (kreisende Pfeile), um eine Aktualisierung aller in der Vorlage verwendeten Assets durchzuführen.
 
 ### Erstellen eines Erlebnisses mit einer Vorlage
 
@@ -181,21 +183,21 @@ Suchen und verwenden Sie eine vorhandene Vorlage in GenStudio for Performance Ma
 
 **So erstellen Sie ein Erlebnis mit einer Vorlage**:
 
-1. Wählen Sie _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Vorlagen]**&#x200B;aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Vorlagen]**&#x200B;aus.
 
 2. Klicken Sie auf eine Vorlage, um eine vollständige Ansicht und eine Liste der Details anzuzeigen.
 
-3. Klicken **[!UICONTROL oben rechts auf Erlebnis]** Pinsel erstellen), um die Vorlage zu verwenden.
+3. Klicken Sie oben rechts auf Erlebnis erstellen **(Pinsel) , um die Vorlage zu verwenden.**
 
-4. Fahren Sie mit [Erstellen](/help/user-guide/create/overview.md#create-use-cases) fort.
+4. Fahren Sie mit dem [Erstellen](/help/user-guide/create/overview.md#create-use-cases) eines Erlebnisses fort.
 
 ## Vorlagen aus AJO und Marketo
 
 Sie können eine Vorlage hochladen, die Sie in Adobe Journey Optimizer (AJO) oder Marketo erstellt haben. GenStudio for Performance Marketing erkennt anwendungsspezifische Muster und ignoriert sie, wobei das Originalformular für die weitere Verwendung in AJO oder Marketo beibehalten wird. Sie müssen keine Änderungen an der ursprünglichen AJO- oder Marketo-Syntax vornehmen.
 
-Um AJO-Vorlagen aus Ihrer Journey Optimizer-Bibliothek in GenStudio (einschließlich der Registerkarte **[!UICONTROL AJO-Vorlage]** beim Erstellen von E-Mail-Erlebnissen zu verwenden, muss Ihr Unternehmen die App [Journey Optimizer für GenStudio](/help/extensibility/journey-optimizer-for-genstudio.md) von Adobe Exchange installieren und konfigurieren.
+Um AJO-Vorlagen aus Ihrer Journey Optimizer-Bibliothek in GenStudio zu verwenden (einschließlich der Registerkarte **[!UICONTROL AJO-Vorlage]** beim Erstellen von E-Mail-Erlebnissen), muss Ihr Unternehmen die App [Journey Optimizer für GenStudio](/help/extensibility/journey-optimizer-for-genstudio.md) von Adobe Exchange installieren und konfigurieren.
 
-Um Marketo-Vorlagen aus Ihrer Marketo Engage-Bibliothek in GenStudio (einschließlich der Registerkarte **[!UICONTROL Marketo-Vorlagen]** beim Erstellen von E-Mail-Erlebnissen zu verwenden, muss Ihr Unternehmen [Marketo für GenStudio](/help/extensibility/marketo-for-genstudio.md) von Adobe Exchange installieren und konfigurieren.
+Um Marketo-Vorlagen aus Ihrer Marketo Engage-Bibliothek in GenStudio zu verwenden (einschließlich der Registerkarte **[!UICONTROL Marketo-Vorlagen]** beim Erstellen von E-Mail-Erlebnissen), muss Ihr Unternehmen [Marketo für GenStudio](/help/extensibility/marketo-for-genstudio.md) von Adobe Exchange installieren und konfigurieren.
 
 Zu den erkannten Anwendungsmustern gehören:
 
@@ -211,4 +213,4 @@ Zu den erkannten Anwendungsmustern gehören:
 
 >[!ENDSHADEBOX]
 
-Passen Sie [&#x200B; Ihre Vorlage mit &#x200B;](/help/user-guide/templates/customize-template.md) an, um anzugeben, wo GenStudio for Performance Marketing Inhalte für Sie generieren soll. [Vorlage hinzufügen](#add-a-template) zum [!DNL Content]-Repository hinzufügen und die Vorlage validieren. Nehmen Sie mit dem Code-Editor kleinere Korrekturen vor.
+Passen Sie als Nächstes [Ihre Vorlage](/help/user-guide/templates/customize-template.md) mit Platzhaltern an, um anzugeben, wo GenStudio for Performance Marketing Inhalte für Sie generieren soll. [Vorlage hinzufügen](#add-a-template) zum [!DNL Content]-Repository und Vorlage validieren. Nehmen Sie mit dem Code-Editor kleinere Korrekturen vor.

@@ -1,6 +1,6 @@
 ---
 title: GenStudio for Performance Marketing [!DNL Brands]
-description: GenStudio for Performance Marketing  [!DNL Brands]  eine umfassende Sammlung von Marken-Assets - Marketing-Kopien, Bilder, Erlebnisse und mehr -, die als Grundlage für die Erstellung markenbezogener Inhalte dienen.
+description: GenStudio for Performance Marketing [!DNL Brands] ist eine umfassende Sammlung von Marken-Assets - Marketing-Kopien, Bilder, Erlebnisse und mehr -, die als Grundlage für die Erstellung markenbezogener Inhalte dienen.
 feature: Brand Personalization, Variant Generation, Generative AI
 exl-id: 34cd40d5-8851-48c2-8bf3-5a07eea05013
 TQID: https://experienceleague.adobe.com/mZ70azBCwP8KshE6iX7hwGvEWawBkU36aDejZbAkRAY
@@ -31,30 +31,38 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8e0898054576454bad9ecdbd1a48b17f955e138
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 1526
+source-wordcount: '1669'
 ht-degree: 2%
-
 ---
-
 # GenStudio for Performance Marketing [!DNL Brands]
 
 Eine Marke unterscheidet eine Organisation, ein Produkt, eine Dienstleistung oder ein Konzept von anderen. Einige Aspekte einer Marke sind objektiv, wie ein Logo, während andere subjektiv sind, wie der Tonfall der Stimme.
 
-GenStudio for Performance Marketing nutzt die Fülle an Markendaten aus Ihrer [!DNL Brand], arbeitet mit [!DNL Product] und [!DNL Persona] zusammen und baut eine umfassende Markenidentität auf. Diese Markenidentität wird verwendet, um die Erstellung von markeninternen Inhalten mithilfe der generativen KI-Technologie von Adobe zu beeinflussen.
+GenStudio for Performance Marketing nutzt die Fülle der Markeninformationen aus Ihren [!DNL Brand], stimmt sie mit [!DNL Product]- und [!DNL Persona]-Informationen zusammen und erstellt eine umfassende Markenidentität. Diese Markenidentität wird verwendet, um die Erstellung von markeninternen Inhalten mithilfe der generativen KI-Technologie von Adobe zu beeinflussen.
+
+Mit der projektbasierten Zugriffssteuerung können System-Manager Markenrichtlinien in jedem Projekt erstellen und veröffentlichen, auf das sie zugreifen können. Benutzer können veröffentlichte Marken in allen Projekten durchsuchen, zu denen sie eingeladen werden, nicht nur im aktiven Projekt. Beim Durchsuchen einer Marke wird diese nicht automatisch zum aktuellen Projekt hinzugefügt. Das vorherige separate Setup-Verfahren für Markenberechtigungen ist nicht erforderlich. Siehe [Arbeiten mit Projekten](/help/user-guide/work-with-projects.md).
 
 ## Verwalten von Marken
 
-Nachdem Sie Markenrichtlinien zu GenStudio for Performance Marketing hinzugefügt haben, können [&#x200B; sie &#x200B;](/help/user-guide/guidelines/add-guidelines.md#manage-brands) (verwalten[&#x200B; veröffentlichen](/help/user-guide/guidelines/add-guidelines.md#publish-brand). Durch die Veröffentlichung stehen sie Ihrem Team zur Asset-Generierung zur Verfügung.
+Nachdem Sie Markenrichtlinien zu GenStudio for Performance Marketing hinzugefügt haben, können Sie sie [verwalten](/help/user-guide/guidelines/add-guidelines.md#manage-brands) und [veröffentlichen](/help/user-guide/guidelines/add-guidelines.md#publish-brand). Durch die Veröffentlichung stehen sie Ihrem Team zur Asset-Generierung zur Verfügung.
 
-[!DNL Brands] können sich entweder im Status _Unveröffentlicht_ oder _Veröffentlicht_ befinden. Neuer [!DNL Brands] als _Unveröffentlicht_.
+[!DNL Brands] kann sich entweder im Status _Veröffentlichung aufgehoben_ oder _Veröffentlichung_ befinden. Neu [!DNL Brands] beginnen als _Veröffentlichung aufgehoben_.
 
-Sie müssen [veröffentlichen [!DNL Brand]](/help/user-guide/guidelines/add-guidelines.md#publish-brand) um sie für die Asset-Generierung durch Ihr Team verfügbar zu machen.
+Sie müssen [eine  [!DNL Brand]](/help/user-guide/guidelines/add-guidelines.md#publish-brand) veröffentlichen, um sie für die Asset-Generierung durch Ihr Team verfügbar zu machen.
 
 Veröffentlichte Marken können bearbeitet (Änderungen sind sofort verfügbar), dupliziert oder veröffentlicht werden. Nur veröffentlichte [!DNL brands] können zum Erstellen und Überprüfen von Inhalten verwendet werden. Siehe [Richtlinien hinzufügen](/help/user-guide/guidelines/add-guidelines.md#manage-brands).
 
 Gelöschte [!DNL Brands] werden 30 Tage lang archiviert und können innerhalb dieses Zeitraums wiederhergestellt werden.
+
+## Freigeben von Marken in allen Projekten
+
+Für Organisationen mit projektbasierter Zugriffssteuerung fügen Sie einen Verweis hinzu, um eine barrierefreie Marke für das aktuelle Projekt freizugeben. Dadurch wird die Marke mit dem Zielprojekt verknüpft, ohne sie aus dem Quellprojekt zu verschieben.
+
+Öffnen Sie im Zielprojekt **[!UICONTROL Marken]** und wählen Sie **[!UICONTROL Alle Marken]** unter der Gruppe **[!UICONTROL Alle Projekte]** in der Filter-Dropdown-Liste aus. Öffnen Sie das Menü **[!UICONTROL Mehr Aktionen]** der Markenkarte und wählen Sie **[!UICONTROL Verweis hinzufügen]**.
+
+Das illustrierte Verfahren finden Sie unter [Freigeben einer Marke für das aktuelle Projekt](/help/user-guide/work-with-projects.md#share-a-brand-with-the-current-project).
 
 ## Markenrichtlinien
 
@@ -64,7 +72,7 @@ Richtlinien geben GenStudio for Performance Marketing ein klares Bild von Ihrem 
 >
 >Wenn Sie Markenrichtlinien hochladen, die in einer anderen Sprache als Englisch verfasst sind, oder manuell eine Marke in einer anderen Sprache erstellen, zeigt GenStudio for Performance Marketing diese Richtlinien in derselben Sprache an.
 
-Einige Kanalrichtlinien, die von [Platform-Richtlinien und ADA-Barrierefreiheitsstandards](/help/user-guide/guidelines/overview.md#compliance) abstrahiert werden, werden als Standardwerte vorausgefüllt.
+Einige Kanalrichtlinien, die von [Plattformrichtlinien und ADA-Barrierefreiheitsstandards](/help/user-guide/guidelines/overview.md#compliance) abstrahiert werden, werden als Standardwerte vorausgefüllt.
 
 ![Markenrichtlinien](/help/assets/brands.png){width="600" zoomable="yes"}
 
@@ -76,25 +84,25 @@ Die folgende Tabelle zeigt die einzelnen Kategorien von Richtlinien und Richtlin
 
 | Richtlinienkategorie | Beschreibung | Best Practices |
 | ------------------| :---------- | :---------- |
-| [!UICONTROL Ton der Stimme] | Die Persönlichkeit der Marke, ausgedrückt durch schriftliche Kommunikation | Verwenden Sie beschreibende Wörter, um die Emotion und den Ton der Marke klar zu vermitteln. <br>_Beispiele_: „echt“, „verspielt“<br><br>Präzise (3-6 Richtlinien) und Fokus auf wichtige Markensprachattribute.<br><br>Wählen Sie Wörter/Ausdrücke aus, die über alle Kommunikationskanäle hinweg konsistent sind, um eine kohärente Markenidentität zu schaffen. |
-| [!UICONTROL Markenwerte] | Prinzipien, die die Markenkultur, Kundenerlebnisse und Geschäftsstrategien bestimmen | Verwenden Sie beschreibende Wörter, um die Mission, Vision und Zielgruppenanforderungen der Marke zu vermitteln. <br>_Beispiele_: „Authentizität“, „inspirierend“, „progressiv“<br><br>Präzise (3-6 Richtlinien) und Fokus auf zentrale Markenwerte/-themen. |
-| [!UICONTROL Redaktionelle Leitlinien] | Kommunikationsrichtlinien zur Definition von Best Practices für die Erstellung von Markenbotschaften | Verwenden Sie positive Formulierungen (5-10 Richtlinien), um eine solide Grundlage zu schaffen.<br>_Beispiele_: „Verwenden Sie einfache, barrierefreie Sprache“ anstelle von „Verwenden Sie keinen Jargon“<br><br>Geben Sie klare und umsetzbare Anleitungen. <br>_Beispiele_: „Sätze unter 20 Wörtern beibehalten“ anstelle von „Präzise sein“<br><br> spiegeln den Stil Ihrer Marke wider, z. B. die Verwendung spezifischer Syntaxvoreinstellungen. <br>_Beispiele_: „Verwenden Sie einen AEM-Bindestrich anstelle eines Doppelpunkts“, „Verwenden Sie den Satzfall“<br><br> Erstellen Sie präzise Richtlinien, die die Konsistenz über alle Ausgaben hinweg gewährleisten. |
-| [!UICONTROL Redaktionelle Einschränkungen] | Kommunikationsrichtlinien, die definieren, was in der Markenbotschaft zu vermeiden ist | Verwenden Sie direkte negative Formulierungen (5-10 Richtlinien), um festzulegen, was vermieden werden soll. <br>_Beispiel_: „Vermeiden Sie die Verwendung von…“<br><br>Geben Sie klare und umsetzbare Anleitungen. <br>_Beispiel_: „Rhetorische Fragen vermeiden“ |
+| [!UICONTROL Tonfall] | Die Persönlichkeit der Marke, ausgedrückt durch schriftliche Kommunikation | Verwenden Sie beschreibende Wörter, um die Emotion und den Ton der Marke klar zu vermitteln. <br>_Beispiele_: „echt“, „verspielt“<br><br>Präzise sein (3-6 Richtlinien) und sich auf die wichtigsten Markensprachattribute konzentrieren.<br><br>Select-Wörter/-Sätze, die über alle Kommunikationskanäle hinweg konsistent sind, um eine kohärente Markenidentität zu schaffen. |
+| [!UICONTROL Markenwerte] | Prinzipien, die die Markenkultur, Kundenerlebnisse und Geschäftsstrategien bestimmen | Verwenden Sie beschreibende Wörter, um die Mission, Vision und Zielgruppenanforderungen der Marke zu vermitteln. <br>_Beispiele_: „Authentizität“, „inspirierend“, „progressiv“<br><br>Präzise (3-6 Richtlinien) sein und sich auf zentrale Markenwerte/-themen konzentrieren. |
+| [!UICONTROL Redaktionelle Richtlinien] | Kommunikationsrichtlinien zur Definition von Best Practices für die Erstellung von Markenbotschaften | Verwenden Sie positive Formulierungen (5-10 Richtlinien), um eine solide Grundlage zu schaffen.<br>_Beispiele_: „Verwenden Sie eine einfache, barrierefreie Sprache“ anstelle von „Verwenden Sie keinen Jargon“<br><br>Bieten Sie eine klare und umsetzbare Anleitung. <br>_Beispiele_: „Sätze unter 20 Wörtern beibehalten“ anstelle von „Präzise sein“<br><br>Spiegeln Sie den Stil Ihrer Marke wider, z. B. mithilfe spezifischer Syntaxvoreinstellungen. <br>_Beispiele_: „Verwenden Sie einen AEM-Bindestrich anstelle eines Doppelpunkts“, „Verwenden Sie einen Satzfall“<br><br>Erstellen Sie präzise Richtlinien, die die Konsistenz über alle Ausgaben hinweg gewährleisten. |
+| [!UICONTROL Redaktionelle Einschränkungen] | Kommunikationsrichtlinien, die definieren, was in der Markenbotschaft zu vermeiden ist | Verwenden Sie direkte negative Formulierungen (5-10 Richtlinien), um festzulegen, was vermieden werden soll. <br>_Beispiel_: „Vermeiden Sie es, …“<br><br>Klare und umsetzbare Anleitungen bereitzustellen. <br>_Beispiel_: „Rhetorische Fragen vermeiden“ |
 
 ### Bildrichtlinien
 
-Die folgende Tabelle zeigt die einzelnen Kategorien von Bildrichtlinien und die zugehörigen Werte. Sie müssen [Kategorie“ &#x200B;](add-guidelines.md#add-brands), z. B. „Allgemeine Kunstrichtlinien“ oder „Produktfotografie“, um die Bildrichtlinien anzuwenden.
+Die folgende Tabelle zeigt die einzelnen Kategorien von Bildrichtlinien und die zugehörigen Werte. Sie müssen [eine Kategorie](add-guidelines.md#add-brands) festlegen, z. B. „Allgemeine Kunstrichtlinien“ oder „Produktfotografie“, um die Bildrichtlinien anwenden zu können.
 
 | Richtlinienkategorie | Beschreibung | Werte |
 | ------------------| :---------- | :---------- |
-| [!UICONTROL Beschreibung] | Allgemeine Informationen für die spezifische Kategorie der hinzugefügten Bildrichtlinie, wie z. B. „Produktfotografie“ oder „Allgemeine Kunstrichtlinien“ | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel für allgemeine Kunstrichtlinie_: „Richtlinien, die für Bilder gelten, die keine Fotos sind, wie Illustrationen und 3D-Rendering“ |
-| [!UICONTROL Content-Typ] | Verfügbare Inhaltstypen für ein Bild | _Kunst_ oder _Foto_ |
+| [!UICONTROL Beschreibung] | Allgemeine Informationen für die spezifische Kategorie der hinzugefügten Bildrichtlinie, wie z. B. „Produktfotografie“ oder „Allgemeine Kunstrichtlinien“ | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel für allgemeine Kunstrichtlinie_: „Richtlinien, die für Bilder gelten, die keine Fotos sind, z. B. Illustrationen und 3D-Renderings“ |
+| [!UICONTROL Inhaltstyp] | Verfügbare Inhaltstypen für ein Bild | _Art_ oder _Foto_ |
 | Komposition | Details zur Platzierung von Objekten, Kamera- und Fototechniken | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar |
-| [!UICONTROL Umgebung] | Details zur Umgebung, z. B. Hintergrundelemente im Bild | _Beispiel_: „Lieber in einer sonnigen Umgebung“ |
-| [!UICONTROL Farbe] | Details zur Farbfamilie, Farbtemperatur, primären/sekundären/tertiären Farben, Farbton, Sättigung, Kontrast | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiele_: „Sicherstellen, dass das Produkt mit minimalen Ablenkungen im Mittelpunkt steht“, „Lebhafte Farben“ |
-| [!UICONTROL Beleuchtung] | Allgemeine oder spezifische Details zur Beleuchtung | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel_: „Ringlicht vor der Person platzieren“ |
+| [!UICONTROL Umgebung] | Details zur Umgebung, z. B. Hintergrundelemente im Bild | _Beispiel_: „Lieber eine sonnige Umgebung verwenden“ |
+| [!UICONTROL Farbe] | Details zur Farbfamilie, Farbtemperatur, primären/sekundären/tertiären Farben, Farbton, Sättigung, Kontrast | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiele_: „Stellen Sie sicher, dass das Produkt bei minimalen Ablenkungen im Mittelpunkt steht“, „Lebendige Farben“ |
+| [!UICONTROL Beleuchtung] | Allgemeine oder spezifische Details zur Beleuchtung | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel_: „Ringlicht vor die Person setzen“ |
 | [!UICONTROL Stimmung] | Beschreibt das Gefühl eines Bildes | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel_: „Bilder müssen immer positive, fröhliche Themen darstellen“ |
-| [!UICONTROL Einschränkungen] | Unabhängig von anderen Richtlinien zu vermeidende Aspekte | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel_: „Fotoaufnahmen in wolkiger Umgebung vermeiden“, „Negative Designs vermeiden“, „Farben können nicht ausgewaschen werden“ |
+| [!UICONTROL Einschränkungen] | Unabhängig von anderen Richtlinien zu vermeidende Aspekte | Aus Richtlinien-Dokumenten extrahiert und manuell konfigurierbar <br><br>_Beispiel_: „Fotoaufnahmen in einer wolkigen Umgebung vermeiden“, „Negative Designs vermeiden“, „Farben können nicht ausgewaschen werden“ |
 
 ### Kanalrichtlinien
 
@@ -104,15 +112,15 @@ Die folgende Tabelle zeigt jeden Kanalabschnitt, die Kanäle, für die er verfü
 
 | Abschnitte | Kanäle | Beschreibung | Best Practices |
 | ------------------| --------- | --------- | -------- |
-| Allgemein | E-Mail-, Meta-, Banner- und Display-Anzeigen | Zweite Betreffzeile oder Text für E-Mail-Vorschau | Definieren Sie den allgemeinen Ton/die Emotionen, um in allen E-Mails konsistent zu sein (2-5 Richtlinien).<br>_Beispiele_: „Behalten Sie einen freundlichen und ansprechenden Ton bei“, „Vermeiden Sie übermäßig formale Sprache“<br><br> |
-| Betreff | email | Ein überzeugender und interessanter Titel, um den Inhalt einer E-Mail zusammenzufassen | Geben Sie spezifische Leitlinien (2-5 Richtlinien) zu Ton, Länge usw. an. Fügen Sie zuvor erfolgreiche Betreffzeilen im Abschnitt _Beispiele_ hinzu, um eine qualitativ bessere Ausgabe zu erzielen.<br>_Beispiel_: „Betreff an E-Mail-Textkörper anpassen“ |
-| Preheader | email | Zweite Betreffzeile oder Text für E-Mail-Vorschau | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche Preheader im Abschnitt _Beispiele_ hinzu, um eine qualitativ bessere Ausgabe zu erzielen.<br>_Beispiel_: „Limit to 60-80 characters“ |
-| Überschrift | E-Mail-, Meta-, Banner- und Display-Anzeigen, LinkedIn | Ein Titel oder Satz, um die Aufmerksamkeit des Lesers zu erregen | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche Überschriften im Abschnitt _Beispiele_ für eine bessere Qualität der Ergebnisse hinzu.<br>_Beispiele_: „Verwenden Sie überzeugende Aussagen, um Aufmerksamkeit zu erregen“ |
-| Unterüberschrift | E-Mail-, Banner- und Display-Anzeigen | Ein zweiter oder dritter Titel oder Satz, um die Aufmerksamkeit des Lesers zu erregen | Geben Sie spezifische Leitlinien (2-5 Richtlinien) an, die den Ton, die ideale Länge usw. definieren. Fügen Sie zuvor erfolgreiche Unterüberschriften im Abschnitt _Beispiele_ für eine bessere Ausgabequalität hinzu.<br>_Beispiele_: „Verwenden Sie schlagkräftige Aussagen, um Aufmerksamkeit zu erregen“ |
-| Beschreibung | LinkedIn | Beschreibende Phrasen, die allgemeine Tonemotionen definieren | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche Beschreibungen im Abschnitt _Beispiele_ für eine bessere Ausgabequalität hinzu.<br>_Beispiele_: „Behalten Sie einen freundlichen und ansprechbaren Ton bei“ |
-| Textkörper | E-Mail-, Meta-, Banner- und Display-Anzeigen, LinkedIn | Marketing-Inhalte, einschließlich Nachrichten, Links und Bildern | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie eine zuvor erfolgreiche Kopie zum Abschnitt _Beispiele_ für eine bessere Ausgabequalität hinzu.<br>_Beispiele_: „Auf 80-100 Zeichen begrenzen“, „Übermäßige Akronyme vermeiden“ |
-| Text auf dem Bild | Meta, LinkIn | Spezifische Leitlinien für den Ton, die ideale Länge usw. für Text, der über den Bildern angezeigt wird | Geben Sie eine spezifische Anleitung (1-2 Sätze) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreichen Text zum Abschnitt _Beispiele_ für eine bessere Ausgabequalität hinzu.<br>_Beispiele_: „Fokus auf den Moment“ |
-| Call-to-action (CTA) | E-Mail-, Meta-, Banner- und Display-Anzeigen | (Call to action) Eine Anleitung für den Leser, die zu einer Antwort inspiriert. Normalerweise ein oder zwei Wörter, z. B. `Get started` | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche CTAs zum Abschnitt _Beispiele_ für eine bessere Ausgabequalität hinzu.<br>_Beispiele_: „Verwenden Sie keine Interpunktion am Ende“ |
+| Allgemein | E-Mail-, Meta-, Banner- und Display-Anzeigen | Zweite Betreffzeile oder Text für E-Mail-Vorschau | Definieren Sie den allgemeinen Ton/die allgemeine Emotion, damit sie im gesamten E-Mail-Versand konsistent ist (2-5 Richtlinien).<br>_Beispiele_: „Behalten Sie einen freundlichen und ansprechenden Ton bei“, „Vermeiden Sie eine übermäßig formale Sprache“<br><br> |
+| Betreff | email | Ein überzeugender und interessanter Titel, um den Inhalt einer E-Mail zusammenzufassen | Geben Sie spezifische Leitlinien (2-5 Richtlinien) zu Ton, Länge usw. an. Fügen Sie zuvor erfolgreiche Betreffzeilen im Abschnitt _Beispiele_ hinzu, um eine qualitativ bessere Ausgabe zu erzielen.<br>_Beispiel_: „Betreff und E-Mail-Textkörper abstimmen“ |
+| Preheader | email | Zweite Betreffzeile oder Text für E-Mail-Vorschau | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche Preheader im Abschnitt _Beispiele_ hinzu, um eine bessere Ausgabequalität zu erzielen.<br>_Beispiel_: „Beschränkung auf 60-80 Zeichen“ |
+| Überschrift | E-Mail-, Meta-, Banner- und Display-Anzeigen, LinkedIn | Ein Titel oder Satz, um die Aufmerksamkeit des Lesers zu erregen | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche Überschriften im Abschnitt _Beispiele_ hinzu, um eine bessere Ausgabequalität zu erzielen.<br>_Beispiele_: „Verwenden Sie schlagkräftige Aussagen, um Aufmerksamkeit zu erregen“ |
+| Unterüberschrift | E-Mail-, Banner- und Display-Anzeigen | Ein zweiter oder dritter Titel oder Satz, um die Aufmerksamkeit des Lesers zu erregen | Geben Sie spezifische Leitlinien (2-5 Richtlinien) an, die den Ton, die ideale Länge usw. definieren. Fügen Sie zuvor erfolgreiche Unterüberschriften im Abschnitt _Beispiele_ hinzu, um eine bessere Ausgabequalität zu erzielen.<br>_Beispiele_: „Verwenden Sie schlagkräftige Aussagen, um Aufmerksamkeit zu erregen“ |
+| Beschreibung | LinkedIn | Beschreibende Phrasen, die allgemeine Tonemotionen definieren | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche Beschreibungen im Abschnitt _Beispiele_ hinzu, um eine bessere Ausgabequalität zu erzielen.<br>_Beispiele_: „Behalten Sie einen freundlichen und ansprechbaren Ton bei“ |
+| Textkörper | E-Mail-, Meta-, Banner- und Display-Anzeigen, LinkedIn | Marketing-Inhalte, einschließlich Nachrichten, Links und Bildern | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie eine zuvor erfolgreiche Kopie zum Abschnitt _Beispiele_ hinzu, um eine bessere Ausgabequalität zu erzielen.<br>_Beispiele_: „Auf 80-100 Zeichen begrenzen“, „Übermäßige Akronyme vermeiden“ |
+| Text auf dem Bild | Meta, LinkIn | Spezifische Leitlinien für den Ton, die ideale Länge usw. für Text, der über den Bildern angezeigt wird | Geben Sie eine spezifische Anleitung (1-2 Sätze) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreichen Text zum Abschnitt _Beispiele_ hinzu, um eine bessere Ausgabequalität zu erzielen.<br>_Beispiele_: „Fokus auf den Moment“ |
+| Call-to-action (CTA) | E-Mail-, Meta-, Banner- und Display-Anzeigen | (Call to action) Eine Anleitung für den Leser, die zu einer Antwort inspiriert. Normalerweise ein oder zwei Wörter, z. B. `Get started` | Geben Sie eine spezifische Anleitung (2-5 Richtlinien) zu Ton, idealer Länge usw. Fügen Sie zuvor erfolgreiche CTAs zum Abschnitt _Beispiele_ hinzu, um eine qualitativ bessere Ausgabe zu erzielen.<br>_Beispiele_: „Verwenden Sie keine Satzzeichen für Ende“ |
 
 #### Richtlinien für Standardkanäle
 
@@ -171,7 +179,7 @@ Add logos to your brand in the **[!UICONTROL Logos]** tab.
 
 ### Logos
 
-[!DNL Brand] Logos dienen als visuelle Symbole für die Identität, Werte und Produkte eines Unternehmens. Sie können ein oder mehrere Logos (maximal 1 GB pro Datei) für ein [!DNL Brand] in den Formaten JPG, JPEG, SVG oder PNG hochladen. Logos können bei der [!DNL Brand] oder in der individuellen _[!DNL Brands]hinzugefügt_. Logos können als Miniaturbild für eine bestimmte [!DNL Brand] verwendet werden.
+[!DNL Brand] Logos dienen als visuelle Symbole, die die Identität, die Werte und die Produkte eines Unternehmens darstellen. Sie können ein oder mehrere Logos (maximal 1 GB pro Datei) für eine [!DNL Brand] in den Formaten JPG, JPEG, SVG oder PNG hochladen. Logos können bei der Erstellung von [!DNL Brand] oder über die jeweilige _[!DNL Brands]-Ansicht_ hinzugefügt werden. Logos können als Miniaturbild für eine bestimmte [!DNL Brand] verwendet werden.
 
 Jedes hochgeladene Logo enthält die folgenden Details in der Logo-Kachel:
 
@@ -179,24 +187,24 @@ Jedes hochgeladene Logo enthält die folgenden Details in der Logo-Kachel:
 - Dateigröße
 - Auflösung
 
-Über das Aktionsmenü (drei Punkte) für ein Logo können Sie [&#x200B; einzelne Logo anzeigen und &#x200B;](/help/user-guide/guidelines/add-guidelines.md#manage-brands):
+Über das Aktionsmenü (drei Punkte) für ein Logo können Sie [Details für ein einzelnes Logo anzeigen und verwalten](/help/user-guide/guidelines/add-guidelines.md#manage-brands):
 
 - **[!UICONTROL Details anzeigen]**
 - **[!UICONTROL Download]**
-- [**[!UICONTROL Als Miniaturansicht der Marke verwenden]**](/help/user-guide/guidelines/add-guidelines.md#change-brand-thumbnail)
+- [**[!UICONTROL Als Miniaturansicht für Marke verwenden]**](/help/user-guide/guidelines/add-guidelines.md#change-brand-thumbnail)
 - **[!UICONTROL Umbenennen]**
 - **[!UICONTROL Löschen]**
 
 ### Farben
 
-Verwalten Sie die Farben innerhalb einzelner [!DNL Brands], um einen konsistenten und barrierefreien Textstil zu gewährleisten. Wählen oder definieren Sie Farben anhand eines Hexadezimalcodes oder RGB-Codes, und es werden nur Vollfarben unterstützt (Deckkraft wird nicht unterstützt). Sie können unbegrenzte Farben hinzufügen, sie in einem Galerieformat anzeigen und sie von Hexadezimal- oder RGB-Code in einen für Menschen lesbaren Namen umbenennen.
+Verwalten Sie die Farben innerhalb der einzelnen [!DNL Brands], um einen konsistenten und barrierefreien Textstil sicherzustellen. Wählen oder definieren Sie Farben anhand eines Hexadezimalcodes oder RGB-Codes, und es werden nur Vollfarben unterstützt (Deckkraft wird nicht unterstützt). Sie können unbegrenzte Farben hinzufügen, sie in einem Galerieformat anzeigen und sie von Hexadezimal- oder RGB-Code in einen für Menschen lesbaren Namen umbenennen.
 
 ![Markenfarben](/help/assets/colors.png){width="600" zoomable="yes"}
 
-Im Aktionsmenü (drei Punkte) für eine Farbe können Sie eine Farbe **[!UICONTROL Bearbeiten]**, **[!UICONTROL Umbenennen]** oder **[!UICONTROL Löschen]**.
+Im Aktionsmenü (drei Punkte) für eine Farbe können Sie **[!UICONTROL eine Farbe bearbeiten]**, **[!UICONTROL umbenennen]** oder **[!UICONTROL löschen]**.
 
 ## Markenvalidierung
 
-In GenStudio for Performance Marketing spielt die Markenvalidierung in Verbindung mit den generativen KI-Funktionen von [!DNL Brands], [!DNL Products] und [!DNL Personas] eine entscheidende Rolle. Dadurch wird sichergestellt, dass alle Ihre Inhalte mit Ihrer Markenidentität und Ihren Bedenken hinsichtlich der Barrierefreiheit konsistent bleiben.
+In GenStudio for Performance Marketing spielt die Markenvalidierung in Verbindung mit den generativen KI-Funktionen [!DNL Brands], [!DNL Products] und [!DNL Personas] eine entscheidende Rolle. Dadurch wird sichergestellt, dass alle Ihre Inhalte mit Ihrer Markenidentität und Ihren Bedenken hinsichtlich der Barrierefreiheit konsistent bleiben.
 
 Siehe [Markenvalidierung](/help/user-guide/guidelines/brand-validation.md).

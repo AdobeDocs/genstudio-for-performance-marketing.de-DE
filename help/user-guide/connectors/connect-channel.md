@@ -40,14 +40,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: '275'
-ht-degree: 1%
+source-wordcount: '333'
+ht-degree: 0%
 ---
 # Verbinden eines Paid-Media-Kontos
 
-Ein _Paid-Media_ Konto bezieht sich auf ein Konto auf einer Werbeplattform eines Drittanbieters, auf der Unternehmen Paid-Advertising-Kampagnen verwalten und ausführen. Diese Konten werden verwendet, um Produkte, Dienstleistungen oder Marken über gebührenpflichtige Kanäle wie Social-Media-Plattformen und Display-Netzwerke zu bewerben. Durch die Verbindung eines Paid-Media-Kontos mit GenStudio for Performance Marketing können Sie den Datenaustausch optimieren, [die Kampagnenleistung in Insights überwachen](/help/user-guide/insights/overview.md) und [mit Activate neue Anzeigenplatzierungen bereitstellen](/help/user-guide/activation/overview.md).
+Ein _Paid-Media-Konto_ bezieht sich auf ein Konto auf einer Werbeplattform eines Drittanbieters, auf der Unternehmen Paid-Advertising-Kampagnen verwalten und ausführen. Diese Konten werden verwendet, um Produkte, Dienstleistungen oder Marken über gebührenpflichtige Kanäle wie Social-Media-Plattformen und Display-Netzwerke zu bewerben. Durch die Verbindung eines Paid-Media-Kontos mit GenStudio for Performance Marketing können Sie den Datenaustausch optimieren, [die Kampagnenleistung in Insights überwachen](/help/user-guide/insights/overview.md) und [mit Activate](/help/user-guide/activation/overview.md) neue Anzeigenplatzierungen bereitstellen.
+
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, überprüfen Sie das [aktive Projekt](/help/user-guide/work-with-projects.md) und das beabsichtigte verbundene Konto. Verbundene Konten können einem oder mehreren Projekten zugewiesen oder [!DNL GenStudio for Performance Marketing] zur Verfügung gestellt werden. Diese Zuweisungen gelten sowohl für Insights als auch für Activate. Siehe [Verknüpftes Konto Projekten zuweisen](/help/user-guide/work-with-projects.md#assign-a-connected-account-to-projects). Wenn das erwartete verbundene Konto nicht verfügbar ist, bitten Sie Ihren Administrator, den Zugriff zu überprüfen.
 
 ## Datenaufnahme
 
@@ -55,7 +57,7 @@ Zunächst importiert GenStudio for Performance Marketing die historischen Daten 
 
 >[!BEGINSHADEBOX]
 
-**Richtlinie zur Datenaufnahme und -speicherung**
+**Datenerfassungs- und -aufbewahrungsrichtlinie**
 
 GenStudio for Performance Marketing bewahrt Kanaldaten 13 Monate lang auf. Diese Aufbewahrungsrichtlinie umfasst die sechs Monate an Daten, die während der ersten Verbindung aufgenommen wurden, um eine umfassende historische Datenanalyse und Berichterstellung sicherzustellen.
 
@@ -64,15 +66,15 @@ GenStudio for Performance Marketing bewahrt Kanaldaten 13 Monate lang auf. Diese
 
 ## Verbindung zu einem Paid Media-Konto herstellen
 
-1. Klicken Sie auf die **[!UICONTROL mit den Auslassungspunkten … Mehr]** in der linken unteren Navigationsleiste.
+1. Klicken Sie auf die Auslassungszeichen **[!UICONTROL … Mehr]** in der linken unteren Navigation.
 
-1. Wählen Sie **[!UICONTROL Einstellungen]** mit dem Zahnradsymbol aus.
+1. Select **[!UICONTROL Einstellungen]** mit dem Zahnradsymbol.
 
-1. Wählen _[!UICONTROL in]_ einen Connector-Typ aus dem Abschnitt _[!UICONTROL Data Connectors]_ und klicken Sie auf **[!UICONTROL Verbinden]**.
+1. Wählen Sie in _[!UICONTROL Einstellungen]_ einen Connector-Typ aus dem Abschnitt _[!UICONTROL Data Connectors]_ aus und klicken Sie auf **[!UICONTROL Verbinden]**.
 
    Wenn bereits verbundene Konten vorhanden sind, können Sie optional auf _Verbundene Konten_ klicken, um eine Liste der Kontonamen, Details und Status anzuzeigen.
 
-1. Wählen Sie den Connector-Typ aus. Lesen Sie die spezifische Anleitungsseite für den Connector-Typ, den Sie für Voraussetzungen ausgewählt haben, und um die Verbindungsschritte abzuschließen:
+1. Select - der Connector-Typ. Lesen Sie die spezifische Anleitungsseite für den Connector-Typ, den Sie für Voraussetzungen ausgewählt haben, und um die Verbindungsschritte abzuschließen:
 
    - [Google Campaign Manager 360](google-cm360.md)
    - [LinkedIn](linkedin-ads.md)

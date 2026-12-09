@@ -44,10 +44,10 @@ level_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '665'
-ht-degree: 100%
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '719'
+ht-degree: 78%
 ---
 # Erste Schritte mit Adobe GenStudio for Performance Marketing
 
@@ -63,7 +63,13 @@ GenStudio for Performance Marketing verwendet Informationen über Ihre Marke und
 
 Das System-Management richtet Adobe GenStudio for Performance Marketing durch Eingabe oder Hochladen von organisationsspezifischen Informationen ein. Durch diese Vorbereitung wird sichergestellt, dass Inhaltsschaffende und mitwirkende Personen die Funktionen der generativen KI effektiv verwenden können, um Kampagnen-Assets zu erstellen und zu prüfen. Sobald ein bzw. eine Adobe-Systemadmin die Produktinstanz Ihrer Organisation bereitstellt und einem Mitglied des GenStudio-System-Managements Berechtigungen zuweist, kann der GenStudio-System-Manager bzw. die GenStudio-System-Managerin das zugrunde liegende Framework für generative KI mithilfe von Richtlinien vorbereiten.
 
-### Schritt 1: Hinzufügen von Richtlinien
+### Schritt 1: Arbeitskontext bestätigen
+
+Beginn mit der [Produktbereitstellung](product-provisioning.md). Wenn in Ihrer Organisation die projektbasierte Zugriffssteuerung aktiviert ist, bestätigen Sie das Projekt, in dem Sie arbeiten werden, bevor Sie Richtlinien erstellen. Siehe [Arbeiten mit Projekten](work-with-projects.md).
+
+Für ein bestehendes Unternehmen, das auf die projektbasierte Zugriffssteuerung umstellt, koordinieren Sie die Einrichtung mit Ihrem Adobe-Konto-Team mithilfe der [Administratormigrationsanleitung](migrate-project-access-control.md). Erstellen Sie keine vorhandenen Ressourcen im Rahmen der Ersteinrichtung neu.
+
+### Schritt 2: Richtlinien hinzufügen
 
 In [Markenrichtlinien](/help/user-guide/guidelines/overview.md) werden Markenmerkmale erfasst. Die zugrunde liegenden generativen KI-Funktionen von GenStudio for Performance Marketing nutzen diese Richtlinien, um Schutzmechanismen für die Inhaltserstellung festzulegen. Sie können entweder Dokumente mit [[!DNL Brands] Richtlinien](/help/user-guide/guidelines/brands.md) hochladen oder Markeninformationen manuell eingeben.
 
@@ -82,15 +88,7 @@ Umfassende und fokussierte Richtlinien für [[!DNL Brands]](/help/user-guide/gui
 
 Das GenStudio-System-Management kann das dem Produkt zugrunde liegende Framework für generative KI vorbereiten, indem die spezifischen Markenanforderungen Ihrer Organisation manuell eingegeben oder hochgeladen werden. Die Einrichtung der Markenrichtlinien einer Organisation ist eine einmalige Aktion. Sie können diese Richtlinien jedoch basierend auf der Volatilität, dem Wachstum und den sich ändernden Marktbedingungen Ihrer Organisation überarbeiten und verbessern.
 
-### Schritt 2: Einrichten eines Adobe Admin Console-Projekts für GenStudio [!DNL Brands]
-
-Systemadmins müssen zusätzliche Setup-Aufgaben durchführen, bevor mitwirkende Personen [!DNL Brands] bearbeiten oder erstellen können. Adobe-Systemadmins führen diese Aufgaben in der Adobe Admin Console aus.
-
-* Erstellen Sie eine neue Benutzergruppe, die alle Benutzenden enthält, die Berechtigungen für [!DNL Brands] bearbeiten und erstellen müssen.
-
-* Erstellen Sie ein neues Projekt in der Adobe Admin Console.
-
-Siehe [Zuweisen von Markenberechtigungen](configure-brand-permissions.md).
+Mit der projektbasierten Zugriffssteuerung können System-Manager Markenrichtlinien in jedem Projekt erstellen und veröffentlichen, auf das sie zugreifen können. Benutzer können veröffentlichte Marken in allen Projekten sehen, zu denen sie eingeladen sind. Das vorherige separate Setup-Verfahren für Markenberechtigungen ist für dieses Modell nicht erforderlich. Siehe [Marken](/help/user-guide/guidelines/brands.md).
 
 ### Schritt 3: Hochladen von Vorlagen
 
@@ -100,7 +98,7 @@ Siehe [Arbeiten mit Vorlagen](/help/user-guide/templates/use-templates.md).
 
 ### Schritt 4: Hochladen von genehmigten Assets
 
-Genehmigte Assets in [!DNL Content] stehen allen Bearbeitenden in GenStudio for Performance Marketing zur Verfügung. Sie können [!DNL Content] mit Assets füllen, die von Inhaltsschaffenden verwendet werden können, um neue Erlebnisse oder Assets zu erstellen.
+Befüllen Sie [!DNL Content] mit genehmigten Assets für Inhalts-Editoren, die beim Erstellen neuer Erlebnisse oder Assets verwendet werden sollen. Überprüfen Sie in Organisationen mit aktivierter projektbasierter Zugriffssteuerung den Projekt- und Elementzugriff, bevor Sie davon ausgehen, dass ein anderer Editor ein Asset verwenden kann.
 
 Siehe [Hochladen von genehmigten Assets](/help/user-guide/content/manage-assets.md).
 

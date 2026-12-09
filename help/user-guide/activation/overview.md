@@ -27,10 +27,10 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 17b2262615e10d82905ce7ebec65857e9a0b9f2a
-workflow-type: ht
-source-wordcount: '413'
-ht-degree: 100%
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
+workflow-type: tm+mt
+source-wordcount: '462'
+ht-degree: 89%
 ---
 # „Aktivieren“ in Adobe GenStudio for Performance Marketing
 
@@ -39,6 +39,8 @@ In GenStudio for Performance Marketing [!DNL Activate] bereiten Sie Anzeigenerle
 [!DNL Activate] stellt das Erlebnis direkt auf dem Kanal bereit, sodass Sie keine Dateien exportieren oder sie manuell in den eigenen Anzeigen-Manager des Kanals hochladen müssen.
 
 Eine GenStudio-System-Managerin oder -Editorin bzw. ein GenStudio-System-Manager oder -Editor muss das Anzeigenkonto für jeden gebührenpflichtigen Anzeigenkanal verbinden, bevor Sie ein Anzeigenerlebnis für diesen Kanal aktivieren können.
+
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, bestätigen Sie das Projekt des Erlebnisses und verwenden Sie ein verbundenes Konto, das diesem Projekt zugewiesen ist oder über [!DNL GenStudio for Performance Marketing] verfügbar ist. Zuweisungen von verbundenen Konten gelten sowohl für Insights als auch für Activate. Erkundigen Sie sich bei Ihrem Administrator, ob das erwartete verbundene Konto nicht verfügbar ist. Siehe [Verbundene Konten in Projekten](/help/user-guide/work-with-projects.md#connected-accounts-across-projects).
 
 ## Aktivieren von Funktionen
 
