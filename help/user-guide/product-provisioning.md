@@ -29,7 +29,7 @@ ht-degree: 1%
 ---
 # Bereitstellen von Adobe GenStudio for Performance Marketing
 
-Ein Adobe-Systemadministrator führt die anfänglichen Bereitstellungsaufgaben in der [Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview) aus. Über die Admin Console kann ein Adobe-Systemadministrator auf das GenStudio-Produktprofil zugreifen und Benutzenden verfügbare Produktlizenzen zuweisen.
+Ein Adobe-Systemadministrator führt die anfänglichen Bereitstellungsaufgaben in der [Adobe Admin Console](https://helpx.adobe.com/de/enterprise/using/admin-console.html#Overview) aus. Über die Admin Console kann ein Adobe-Systemadministrator auf das GenStudio-Produktprofil zugreifen und Benutzenden verfügbare Produktlizenzen zuweisen.
 
 >[!NOTE]
 >
@@ -45,7 +45,7 @@ Innerhalb der Admin Console definiert das Produktprofil Regeln und Benutzerprofi
 
 **Zugriff auf das GenStudio-Produktprofil**
 
-1. Klicken Sie in Ihrer Begrüßungs-E-Mail auf **Erste Schritte**, um zur [Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview) zu navigieren.
+1. Klicken Sie in Ihrer Begrüßungs-E-Mail auf **Erste Schritte**, um zur [Adobe Admin Console](https://helpx.adobe.com/de/enterprise/using/admin-console.html#Overview) zu navigieren.
 
 1. Melden Sie sich mit Ihrer Adobe ID bei der Admin Console an.
 
@@ -77,7 +77,7 @@ Anleitungen zum Zuweisen von GenStudio for Performance Marketing-Benutzerrollen 
 
 Sie können Benutzer einzeln hinzufügen oder Kontoinformationen für mehrere Benutzer importieren:
 
-* [Benutzer einzeln verwalten](https://helpx.adobe.com/enterprise/using/manage-users-individually.html#add-users)
+* [Benutzer einzeln verwalten](https://helpx.adobe.com/de/enterprise/using/manage-users-individually.html#add-users)
 
 * [Mehrere Benutzer verwalten/CSV-Massen-Upload](https://helpx.adobe.com/de/enterprise/using/bulk-upload-users.html)
 

@@ -122,7 +122,7 @@ Ein _Projekt_ bietet einen Speicherort, an dem ausgewählte Benutzer Assets spei
 
 1. Wählen Sie **[!UICONTROL Erstellen]** aus. Das Popup-Fenster _Zum Projekt einladen_ wird geöffnet.
 
-Siehe [Projekte verwalten](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) im _Administrationshandbuch für Unternehmen und Teams_.
+Siehe [Projekte verwalten](https://helpx.adobe.com/de/enterprise/using/projects-in-business-storage.html) im _Administrationshandbuch für Unternehmen und Teams_.
 
 ## Schritt 5: Benutzergruppe zum Projekt einladen
 

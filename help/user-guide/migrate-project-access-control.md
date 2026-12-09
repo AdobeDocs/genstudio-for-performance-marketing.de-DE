@@ -62,7 +62,7 @@ Bereiten Sie eine Zuordnung von Benutzergruppen, Produktprofilen, Projekten und 
 
 System-Manager können Markenrichtlinien in jedem Projekt erstellen und veröffentlichen, auf das sie zugreifen können. Benutzer können veröffentlichte Marken in allen Projekten durchsuchen, zu denen sie eingeladen werden. Beim Durchsuchen von Projekten wird dem aktuellen Projekt nicht automatisch ein Markenverweis hinzugefügt.
 
-Siehe [Produktbereitstellung](product-provisioning.md), [Benutzerrollen und -berechtigungen](user-roles.md) und [Verwalten von Projekten in Business Storage](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) für die entsprechenden Verwaltungsaufgaben.
+Siehe [Produktbereitstellung](product-provisioning.md), [Benutzerrollen und -berechtigungen](user-roles.md) und [Verwalten von Projekten in Business Storage](https://helpx.adobe.com/de/enterprise/using/projects-in-business-storage.html) für die entsprechenden Verwaltungsaufgaben.
 
 Überprüfen Sie im Dialogfeld **[!UICONTROL Personen einladen]** die ausgewählte Gruppe und Projektrolle, bevor Sie eine Einladung senden. Die folgenden Beispiele zeigen eine Einladung zum Editor und eine Einladung zum Kommentar.
 
