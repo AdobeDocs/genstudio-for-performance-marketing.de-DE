@@ -49,7 +49,7 @@ Das Produktprofil und die Projektberechtigung dienen verschiedenen Zwecken. Die 
 >
 >Diese Anleitung gilt für Organisationen mit aktivierter projektbasierter Zugriffssteuerung. Wenn Ihr Unternehmen den Wechsel nicht vollzogen hat, bestätigen Sie die entsprechende Einrichtung mit Ihrem Adobe-Account-Team.
 
-Ein Adobe-Systemadministrator verwaltet Benutzergruppen und Produktprofile in der [Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview). Gehen Sie wie folgt vor, um eine Gruppe vorzubereiten und ihren Mitgliedern Zugriff auf das Projekt zu gewähren, in dem sie Marken verwalten.
+Ein Adobe-Systemadministrator verwaltet Benutzergruppen und Produktprofile in der [Adobe Admin Console](https://helpx.adobe.com/de/enterprise/using/admin-console.html#Overview). Gehen Sie wie folgt vor, um eine Gruppe vorzubereiten und ihren Mitgliedern Zugriff auf das Projekt zu gewähren, in dem sie Marken verwalten.
 
 ## Schritt 1: Erstellen einer Benutzergruppe
 
@@ -109,7 +109,7 @@ Das Hinzufügen von Benutzern zur Gruppe ersetzt nicht die Projekteinladung in S
 
 Wählen Sie das Projekt aus, das die Marken enthalten soll. Verwenden Sie ein vorhandenes Projekt oder erstellen Sie bei Bedarf ein Projekt für die Arbeit Ihres Teams. Es ist kein bestimmter Projektname erforderlich.
 
-Siehe [Projekte verwalten](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) im _Administrationshandbuch für Unternehmen und Teams_.
+Siehe [Projekte verwalten](https://helpx.adobe.com/de/enterprise/using/projects-in-business-storage.html) im _Administrationshandbuch für Unternehmen und Teams_.
 
 ## Schritt 5: Benutzergruppe zum Projekt einladen
 
