@@ -45,26 +45,28 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '732'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # Asset-Details
 
 Adobe GenStudio for Performance Marketing speichert genehmigte Inhalte mit Rich-Metadaten für die Auffindbarkeit und das Performance-Tracking.
 
-Jedes Asset (einschließlich Erlebnissen und Vorlagen) verfügt über zugehörige _Details_ (Metadaten), die dabei helfen, die Content-Performance zu identifizieren, zu verfolgen, zu verwenden und aus ihr zu lernen.
+Jedem Asset (einschließlich Erlebnissen und Vorlagen) sind _Details_ (Metadaten) zugeordnet, die Ihnen bei der Identifizierung, Verfolgung, Verwendung und Nutzung der Content-Performance helfen.
 
-**Anzeigen von Asset-Details**:
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, überprüfen Sie das [aktive Projekt](/help/user-guide/work-with-projects.md) und Ihren Zugriff auf das Element, bevor Sie seine bearbeitbaren Metadaten ändern. Fehlende Inhalte können auf einen Projektkontext oder ein Zugriffsproblem hinweisen, nicht auf fehlende Metadaten.
 
-1. Wählen Sie _[!DNL Content]_&#x200B;ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+**Asset-Details anzeigen**:
 
-1. Gehen Sie in der Asset-Ansicht zum Abschnitt _[!UICONTROL Details]_ auf der rechten Seite.
+1. Wählen Sie in _[!DNL Content]_ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
-1. Wenn der Abschnitt _[!UICONTROL Details]_ nicht sichtbar ist, klicken Sie auf das Symbol **[!UICONTROL Information]** (i).
+1. Überprüfen Sie in der Asset-Ansicht den Abschnitt _[!UICONTROL Details]_ auf der rechten Seite.
 
-Asset-Details enthalten Metadaten, die während des Erstellungs- oder Upload-Prozesses angewendet wurden. Asset-Metadatentypen umfassen [Systemmetadaten](#system-metadata) und [benutzerdefinierte Metadaten](#user-defined-metadata).
+1. Wenn der Abschnitt _[!UICONTROL Details]_ nicht sichtbar ist, klicken Sie auf das Symbol **[!UICONTROL Informationen]** (i).
+
+Asset-Details enthalten Metadaten, die während des Erstellungs- oder Upload-Prozesses angewendet wurden. Asset-Metadatentypen enthalten [Systemmetadaten](#system-metadata) und [benutzerdefinierte Metadaten](#user-defined-metadata).
 
 Das folgende Bild-Asset enthält Systemmetadaten, die den Dateityp, die Größe und andere Eigenschaften beschreiben, ein benutzerdefiniertes Keyword und mehrere von KI erkannte Attribute und Farben.
 
@@ -82,7 +84,7 @@ Einige Asset-Metadaten werden beim Hochladen eines Assets automatisch erfasst, z
 
 Wenn Sie ein genehmigtes Asset in [!DNL Content] speichern, verwendet GenStudio for Performance Marketing die KI- und maschinellen Lernfunktionen von Adobe, um das Asset zu untersuchen und Tags basierend auf den Asset-Funktionen anzuwenden. Beispielsweise kann ein Bild einer Katze zu Attribut-Tags wie `pet photography` oder `cat` und Farb-Tags führen, die dominante Farben im Bild identifizieren. Sie können Tags, die erkannt und automatisch angewendet werden, nicht bearbeiten.
 
-Siehe [!DNL Insights] [Attributkategorien](/help/user-guide/insights/attributes.md#categories) für detaillierte Listen mit Bild-, Video- und Textfunktionen.
+Unter [!DNL Insights] [Attributkategorien](/help/user-guide/insights/attributes.md#categories) finden Sie eine detaillierte Liste der Bild-, Video- und Textfunktionen.
 
 ### Erzeugte Inhaltsmetadaten
 
@@ -96,13 +98,13 @@ Beim [Hochladen eines Assets](/help/user-guide/content/manage-assets.md#add-asse
 
 **So bearbeiten Sie die benutzerdefinierten Metadaten**:
 
-1. Wählen Sie _[!DNL Content]_&#x200B;ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+1. Wählen Sie in _[!DNL Content]_ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
-1. Gehen Sie in der Asset-Ansicht zum Abschnitt _[!UICONTROL Details]_ auf der rechten Seite.
+1. Überprüfen Sie in der Asset-Ansicht den Abschnitt _[!UICONTROL Details]_ auf der rechten Seite.
 
-1. Klicken Sie **[!UICONTROL Details bearbeiten]** (Bleistift), um Asset-, Erlebnis- oder Vorlagenmetadaten zu bearbeiten.
+1. Klicken Sie auf **[!UICONTROL Details bearbeiten]** (Bleistift), um Asset-, Erlebnis- oder Vorlagenmetadaten zu bearbeiten.
 
-   Je mehr Details Sie angeben, desto zuverlässiger werden die Funktionen von GenStudio for Performance Marketing. Wählen Sie ein oder mehrere Details aus der Liste aus oder geben Sie gegebenenfalls ein neues ein, z. B. mit Schlüsselwörtern. Jedes hinzugefügte Detail wird unter der Liste angezeigt. Klicken Sie auf **`x`** , um ein Detail zu entfernen.
+   Je mehr Details Sie angeben, desto zuverlässiger werden die Funktionen von GenStudio for Performance Marketing. Select kann ein oder mehrere Details aus der Liste hinzufügen oder ggf. ein neues eingeben, z. B. mit Schlüsselwörtern. Jedes hinzugefügte Detail wird unter der Liste angezeigt. Klicken Sie auf **`x`**, um ein Detail zu entfernen.
 
 ### Metadatendetails
 
@@ -111,12 +113,12 @@ In der folgenden Tabelle sind die Metadaten (Asset-Details) aufgeführt, die Sie
 | Feld | Beschreibung |
 | -------------- | ----------- |
 | Titel | Name des Assets; der Standardtitel kann der ursprüngliche Dateiname sein |
-| [!DNL Campaigns] | [[!DNL Campaigns]](/help/user-guide/campaigns/overview.md) enthalten Werbeinhalte mit konsistentem Messaging, um ein Geschäftsziel zu erreichen. Durch <br> auf einen Kampagnen-Link gelangen Sie zur Übersichtsseite der Kampagne |
+| [!DNL Campaigns] | [[!DNL Campaigns]](/help/user-guide/campaigns/overview.md) Werbeinhalte mit konsistentem Messaging zum Erreichen eines Geschäftsziels<br>Durch Klicken auf einen Kampagnen-Link gelangen Sie zur Übersichtsseite der Kampagne |
 | [!DNL Brands] | [[!DNL Brands]](/help/user-guide/guidelines/brands.md) wurde zu GenStudio for Performance Marketing hinzugefügt und zur Verwendung veröffentlicht |
 | [!DNL Products] | [[!DNL Products]](/help/user-guide/guidelines/products.md) zur Verwendung zu GenStudio for Performance Marketing hinzugefügt |
 | [!DNL Personas] | [[!DNL Personas]](/help/user-guide/guidelines/personas.md) zur Verwendung zu GenStudio for Performance Marketing hinzugefügt |
 | Kanäle | Plattformen für die Verteilung bestimmter Inhaltstypen wie E-Mail und Banner und Display-Anzeige |
-| [!UICONTROL Zeitraum] | Zeitrahmen, für den das Asset verwendet wird, z. B. Quartal, Saison, Jahr usw. Beispiel: `Winter 2023` |
+| [!UICONTROL Zeitrahmen] | Zeitrahmen, für den das Asset verwendet wird, z. B. Quartal, Saison, Jahr usw. Beispiel: `Winter 2023` |
 | Region | Regionen, für die das Asset verwendet wird. Beispiele: `North America`, `APAC`, `Italy` |
 | Sprache | Sprachen, für die das Asset verwendet wird. Beispiel: `Spanish` |
 | Suchbegriffe | Benutzerdefinierte Keywords werden zur weiteren Identifizierung von Asset-Merkmalen und -Zweck verwendet |
@@ -127,17 +129,17 @@ In der folgenden Tabelle sind die Metadaten (Asset-Details) aufgeführt, die Sie
 
 ## Erzeugungskontext
 
-Der Abschnitt [!UICONTROL Generativer Kontext] zeigt, welche Informationen zum Generieren des Erlebnisses verwendet wurden, z. B. die während des [!DNL Create] verwendeten `Prompt`. Diese insight kann Ihnen dabei helfen, noch erfolgreichere Varianten zu erstellen.
+Der Abschnitt [!UICONTROL Erzeugungskontext] zeigt, welche Informationen zum Generieren des Erlebnisses verwendet wurden, z. B. die während des [!DNL Create]-Prozesses verwendeten `Prompt`. Diese insight kann Ihnen dabei helfen, noch erfolgreichere Varianten zu erstellen.
 
 Die Informationen können Folgendes umfassen:
 
-- `Brand`-, `Product`- und `Persona`, die während des [!DNL Create] ausgewählt wurden
+- Die Parameter `Brand`, `Product` und `Persona` wurden während des Prozesses [!DNL Create] ausgewählt
 - `Subject line` und `Preheader` für E-Mail-Erlebnisse
-- `Headline` und `Body` für Meta Ads
+- `Headline` und `Body` für Meta-Anzeigen
 
 ## Verlauf
 
-Erweitern Sie den _[!UICONTROL Verlauf]_ in einem Erlebnis, um eine Zeitleiste mit Genehmigungen und Aktivitäten anzuzeigen. Beispiel: Ein genehmigtes Erlebnis zeigt das Genehmigungsdatum, die Genehmigungszeit und die genehmigende Person an:
+Erweitern Sie den Abschnitt _[!UICONTROL Verlauf]_ in einem Erlebnis, um eine Zeitleiste mit Genehmigungen und Aktivitäten anzuzeigen. Beispiel: Ein genehmigtes Erlebnis zeigt das Genehmigungsdatum, die Genehmigungszeit und die genehmigende Person an:
 
 ```
 Approved

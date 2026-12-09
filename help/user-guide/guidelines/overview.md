@@ -39,18 +39,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d94ff1dbb6f030f0fae6eaacdbb3600c0e09c580
-workflow-type: ht
-source-wordcount: 505
-ht-degree: 100%
-
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '546'
+ht-degree: 92%
 ---
-
 # Richtlinien für GenStudio for Performance Marketing
 
->[!VIDEO](https://video.tv.adobe.com/v/3502938?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3502922?learn=on)
 
 Richtlinien für GenStudio for Performance Marketing können entweder hochgeladen oder manuell zu GenStudio for Performance Marketing hinzugefügt werden. So können Benutzende Markenrichtlinien erstellen, die die Essenz der Markenidentität erfassen.
+
+Wenn die projektbasierte Zugriffssteuerung aktiviert ist, [wählen Sie Ihr Projekt aus](/help/user-guide/work-with-projects.md), bevor Sie projektbezogene Richtlinien erstellen. System-Manager können Markenrichtlinien in jedem Projekt erstellen und veröffentlichen, auf das sie zugreifen können. Benutzer können veröffentlichte Marken in allen Projekten sehen, zu denen sie eingeladen sind.
 
 Die folgenden Richtlinien tragen dazu bei, dass alle KI-generierten Inhalte auf die Markenidentität und die Barrierefreiheitsspezifikationen zugeschnitten sind, was eine effektive Personalisierung von Inhalten ermöglicht:
 
