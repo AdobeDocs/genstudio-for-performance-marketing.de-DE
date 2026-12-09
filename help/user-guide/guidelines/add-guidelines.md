@@ -81,7 +81,7 @@ Siehe [[!DNL Brands]](/help/user-guide/guidelines/brands.md).
 
 **Hochladen von Markendokumenten**:
 
-1. Wählen Sie im Bedienfeld _[!DNL Brands]_die Schaltfläche **[!UICONTROL Marke hinzufügen]**.
+1. Wählen Sie im Bedienfeld _[!DNL Brands]_&#x200B;die Schaltfläche **[!UICONTROL Marke hinzufügen]**.
 1. Wählen Sie **[!UICONTROL PDF hochladen]** und geben Sie einen Markennamen in das Popup _Wählen Sie eine Möglichkeit, Ihre Marke hinzuzufügen_.
 1. Wählen Sie **[!UICONTROL Weiter]**.
 1. Durchsuchen Sie Ihre Dokumente zu Markenrichtlinien und fügen Sie sie in das Popup-Fenster _[!UICONTROL Marke hinzufügen]_ ein.
@@ -115,7 +115,7 @@ Sie können Markendetails manuell hinzufügen, anstatt vorhandene Markendokument
    - _Verwendung dieser Marke_: Klicken Sie auf **[!UICONTROL Hinzufügen]** (oder klicken Sie in das Textfeld, um den vorhandenen Text zu ändern) und geben Sie eine Übersicht und Nutzungsinformationen über die Marke ein. Klicken Sie auf **[!UICONTROL Änderungen speichern]**.
    - [_[!DNL Brand] Sprachrichtlinien _](brands.md#brand-voice-guidelines): Fügen Sie in jedem Feld „Richtlinien“ die entsprechenden Informationen hinzu.
 
-     ![[!DNL Brand] Sprachrichtlinien hinzufügen ](/help/assets/brand-voice-add.png){width="500" zoomable="yes"}
+     ![[!DNL Brand] Sprachrichtlinien hinzufügen &#x200B;](/help/assets/brand-voice-add.png){width="500" zoomable="yes"}
 
    - [_Bildrichtlinien_](brands.md#image-guidelines): Klicken Sie auf **[!UICONTROL Kategorie hinzufügen]**, um Richtlinienkategorien hinzuzufügen, wie „Allgemeine Kunstrichtlinien“ oder „Produktfotografie“. Füllen Sie Richtlinien in jede hinzugefügte Kategorie.
    - [_Kanalrichtlinien_](brands.md#channel-guidelines): Klicken Sie auf jeden verfügbaren Kanal und fügen Sie entsprechende Richtlinien hinzu.
@@ -160,7 +160,7 @@ Sie können ein vorhandenes [!DNL Brand]-Logo in der Ansicht der Registerkarte [
 
 Bevor Sie einen [!DNL Brand]-Entwurf veröffentlichen, klicken Sie durch alle Abschnitte der Richtlinien, um alle ausgefüllten Informationen zu überprüfen. Nehmen Sie bei Bedarf Änderungen an den Markenrichtlinien vor.
 
-In _[!DNL Brands]_werden alle Entwürfe oder veröffentlichten [!DNL Brands] als Kacheln angezeigt. Ein Status-Badge-_ Veröffentlicht _oder_ Entwurf _- und das letzte Mal, dass die Marke geändert wurde, wird unten auf jeder Kachel angezeigt.
+In _[!DNL Brands]_&#x200B;werden alle Entwürfe oder veröffentlichten [!DNL Brands] als Kacheln angezeigt. Ein Status-Badge-_ Veröffentlicht _oder_ Entwurf _- und das letzte Mal, dass die Marke geändert wurde, wird unten auf jeder Kachel angezeigt.
 
 >[!TIP]
 >
@@ -186,7 +186,7 @@ Die veröffentlichte Marke ist jetzt für die Verwendung in [_[!DNL Create]_](/h
 
 ### Verwalten von Marken
 
-Auf der Startseite von _[!DNL Brands]_können Sie klicken, um eine bereits erstellte Marke zu öffnen und zu verwalten oder zu veröffentlichen.
+Auf der Startseite von _[!DNL Brands]_&#x200B;können Sie klicken, um eine bereits erstellte Marke zu öffnen und zu verwalten oder zu veröffentlichen.
 
 Um **Markeninformationen anzuzeigen**, klicken Sie im linken Navigationsbereich auf **[!UICONTROL [!DNL Brands]]** und anschließend auf eine bestehende Marke, um sie zu öffnen.
 
@@ -206,7 +206,7 @@ Um **Markeninformationen anzuzeigen**, klicken Sie im linken Navigationsbereich 
 
       Das Popup-Fenster bestätigt, dass die Marke dupliziert wird - „Neue Marke erstellt“. Die duplizierte Marke befindet sich zunächst im Modus _Veröffentlichung aufgehoben_.
 
-   1. Passen Sie die duplizierte Marke an und veröffentlichen Sie sie dann [](#publish-brand), um sie für die Verwendung verfügbar zu machen.
+   1. Passen Sie die duplizierte Marke an und veröffentlichen Sie sie dann [&#128279;](#publish-brand), um sie für die Verwendung verfügbar zu machen.
 1. Um eine Marke zu löschen, wählen Sie **[!UICONTROL Löschen]** aus dem Aktionsmenü [!DNL Brands].
 
 ## Fügen Sie [!DNL Personas] hinzu.
@@ -227,7 +227,7 @@ Sie können eigene Rollendokumente hochladen, um neue Rollen zu füllen.
 
 Siehe [[!DNL Personas]](/help/user-guide/guidelines/personas.md).
 
-1. Wählen Sie im Bedienfeld _[!DNL Personas]_die Schaltfläche **[!UICONTROL Rolle hinzufügen]**.
+1. Wählen Sie im Bedienfeld _[!DNL Personas]_&#x200B;die Schaltfläche **[!UICONTROL Rolle hinzufügen]**.
 1. Wählen Sie **[!UICONTROL Dateien hochladen]** und geben Sie einen Personennamen in das Popup _Wählen Sie eine Möglichkeit, Ihre Persona hinzuzufügen_.
 1. Wählen Sie **[!UICONTROL Weiter]**.
 1. Durchsuchen Sie Ihre Dokumente zu Persona-Richtlinien und fügen Sie sie zum Popup _[!UICONTROL Persona hinzufügen]_ hinzu oder ziehen Sie sie dorthin.
@@ -269,7 +269,7 @@ Sie können zum Ausfüllen einer neuen [Rolle](personas.md) persönliche Details
    1. Klicken Sie auf **[!UICONTROL Bild verwenden]**.
    1. Um das Titelbild neu zu positionieren, klicken Sie im Aktionsmenü auf **[!UICONTROL Neu positionieren]**, ziehen Sie das Bild an die gewünschte Position und klicken Sie auf **[!UICONTROL Speichern]**.
 
-   Um Ihre erstellte [!DNL Personas] anzuzeigen, klicken Sie auf den Rückwärtspfeil oben in der Ansicht _Persona_, um zurück zur Startseite von _[!DNL Personas]_zu navigieren.
+   Um Ihre erstellte [!DNL Personas] anzuzeigen, klicken Sie auf den Rückwärtspfeil oben in der Ansicht _Persona_, um zurück zur Startseite von _[!DNL Personas]_&#x200B;zu navigieren.
 
 ### [!DNL Personas] aus URL wird hinzugefügt
 
@@ -286,7 +286,7 @@ Sie können zum Ausfüllen einer neuen [Rolle](personas.md) persönliche Details
 
 ### Verwalten von [!DNL Personas]
 
-In der _[!DNL Personas]_-Startseite können Sie **eine bereits erstellte[!DNL Persona]**öffnen, um sie zu bearbeiten oder zu überprüfen, oder **eine Rolle**aus der Liste löschen:
+In der _[!DNL Personas]_-Startseite können Sie **eine bereits erstellte[!DNL Persona]**&#x200B;öffnen, um sie zu bearbeiten oder zu überprüfen, oder **eine Rolle**&#x200B;aus der Liste löschen:
 
 - Select **[!UICONTROL Öffnen]** Sie das Aktionsmenü [!DNL Personas], um eine vorhandene Rolle zu überarbeiten und zu überprüfen.
 - Select **[!UICONTROL Löschen]** aus dem Aktionsmenü [!DNL Personas], um **eine Rolle zu löschen**.
@@ -298,7 +298,7 @@ Hinzufügen eines Produkts:
 
 1. Klicken Sie im linken Navigationsbereich auf **[!DNL More]** und dann auf **[!DNL Products]** in der Liste _Freigegeben_.
    ![Richtlinien in GenStudio for Performance Marketing](/help/assets/guidelines.png){width="650" zoomable="yes"}
-1. Wählen Sie im Bedienfeld _[!DNL Products]_die Option **[!UICONTROL Produkt hinzufügen]**.
+1. Wählen Sie im Bedienfeld _[!DNL Products]_&#x200B;die Option **[!UICONTROL Produkt hinzufügen]**.
 1. Wählen Sie, [ein Produkt hochzuladen](#upload-a-product), [ein Produkt manuell zu erstellen](#manually-add-a-product), oder [Produkte über eine URL hinzufügen](#adding-products-from-url). Wenn Sie Dateien hochladen oder ein Produkt manuell hinzufügen, wählen Sie Richtlinien aus und geben Sie Ihre Produktdetails ein.
 
 ![Einen [!DNL Product]](/help/assets/products-add.png){width="650" zoomable="yes" align="center"} hinzufügen
@@ -353,7 +353,7 @@ Sie können Produktdetails manuell hinzufügen, anstatt vorhandene Produktdokume
    1. Klicken Sie auf **[!UICONTROL Bild verwenden]**.
    1. Um das Titelbild neu zu positionieren, klicken Sie im Aktionsmenü auf **[!UICONTROL Neu positionieren]**, ziehen Sie das Bild an die gewünschte Position und klicken Sie auf **[!UICONTROL Speichern]**.
 
-   Um Ihre erstellte [!DNL Products] anzuzeigen, klicken Sie auf den Rückwärtspfeil oben in der Ansicht _Produkt_, um zurück zur Startseite von _[!DNL Products]_zu navigieren.
+   Um Ihre erstellte [!DNL Products] anzuzeigen, klicken Sie auf den Rückwärtspfeil oben in der Ansicht _Produkt_, um zurück zur Startseite von _[!DNL Products]_&#x200B;zu navigieren.
 
 ### Hinzufügen von Produkten über URL
 
@@ -370,7 +370,7 @@ Sie können Produktdetails manuell hinzufügen, anstatt vorhandene Produktdokume
 
 ### Verwalten von [!DNL Products]
 
-In der _[!DNL Products]_-Startseite können Sie **eine bereits erstellte[!DNL Product]**öffnen, um sie zu bearbeiten oder zu überprüfen, oder **ein Produkt**aus der Liste löschen:
+In der _[!DNL Products]_-Startseite können Sie **eine bereits erstellte[!DNL Product]**&#x200B;öffnen, um sie zu bearbeiten oder zu überprüfen, oder **ein Produkt**&#x200B;aus der Liste löschen:
 
 - Select **[!UICONTROL Öffnen]** aus dem Aktionsmenü [!DNL Products], um ein vorhandenes Produkt zu überarbeiten und zu überprüfen.
 - Select **[!UICONTROL Löschen]** aus dem Aktionsmenü [!DNL Products], um **ein Produkt zu löschen**.
@@ -380,11 +380,11 @@ In der _[!DNL Products]_-Startseite können Sie **eine bereits erstellte[!DNL Pr
 
 >[!NOTE]
 >
->Die Funktion [!DNL Audiences] erfordert Onboarding durch das Adobe-Team, damit sie in GenStudio angezeigt wird. Wenn _[!DNL Audiences]_nicht in den Vorlagenparametern angezeigt wird, wenden Sie sich an den Adobe-Support.
+>Die Funktion [!DNL Audiences] erfordert Onboarding durch das Adobe-Team, damit sie in GenStudio angezeigt wird. Wenn _[!DNL Audiences]_&#x200B;nicht in den Vorlagenparametern angezeigt wird, wenden Sie sich an den Adobe-Support.
 
 [!DNL Audiences] bietet zielgerichtete Kundensegmente aus Adobe Real-Time Customer Data Platform (RTCDP), die präzise Zielgruppendaten in Ihren Workflow zur Inhaltserstellung einbringen. GenStudio for Performance Marketing nutzt Zielgruppendefinitionen, um Ihnen bei der Erstellung maßgeschneiderter Marketing-Inhalte zu helfen, die mit bestimmten Kundensegmenten abgestimmt sind.
 
-[!DNL Audiences] werden im Parameterbereich in [ im Workflow _[!DNL Create]_](../create/overview.md#templates) als Dropdown-Liste angezeigt._[!DNL Audiences]_ kann die Spezifität von _[!DNL Personas]_erhöhen, wenn beide Richtlinien verwendet werden, kann aber auch unabhängig voneinander effektiv verwendet werden.
+[!DNL Audiences] werden im Parameterbereich in [&#x200B; im Workflow _[!DNL Create]_](../create/overview.md#templates) als Dropdown-Liste angezeigt._[!DNL Audiences]_ kann die Spezifität von _[!DNL Personas]_&#x200B;erhöhen, wenn beide Richtlinien verwendet werden, kann aber auch unabhängig voneinander effektiv verwendet werden.
 
 Während des Onboarding werden Zielgruppendefinitionen importiert und in ein GenStudio-kompatibles Format umgewandelt. Dieser Vorgang dauert in der Regel einige Tage. Wenden Sie sich an Ihr Adobe-Team, um es einzuleiten.
 
@@ -392,7 +392,7 @@ Während des Onboarding werden Zielgruppendefinitionen importiert und in ein Gen
 
 - Organisatorischer Zugriff auf Adobe Real-Time Customer Data Platform
 - Vorhandene Zielgruppen bereits in RTCDP-Sandboxes konfiguriert
-- Die Integration mit _[!DNL Audience]_erfordert einen manuellen Onboarding-Prozess durch das Adobe-Team
+- Die Integration mit _[!DNL Audience]_&#x200B;erfordert einen manuellen Onboarding-Prozess durch das Adobe-Team
 
 **Zielgruppe auswählen**:
 

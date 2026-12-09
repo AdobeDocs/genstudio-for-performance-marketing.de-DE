@@ -60,7 +60,7 @@ Wenn die projektbasierte Zugriffssteuerung aktiviert ist, überprüfen Sie das [
 
 **Asset-Details anzeigen**:
 
-1. Wählen Sie in _[!DNL Content]_ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+1. Wählen Sie in _[!DNL Content]_&#x200B;ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
 1. Überprüfen Sie in der Asset-Ansicht den Abschnitt _[!UICONTROL Details]_ auf der rechten Seite.
 
@@ -98,7 +98,7 @@ Beim [Hochladen eines Assets](/help/user-guide/content/manage-assets.md#add-asse
 
 **So bearbeiten Sie die benutzerdefinierten Metadaten**:
 
-1. Wählen Sie in _[!DNL Content]_ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+1. Wählen Sie in _[!DNL Content]_&#x200B;ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
 1. Überprüfen Sie in der Asset-Ansicht den Abschnitt _[!UICONTROL Details]_ auf der rechten Seite.
 

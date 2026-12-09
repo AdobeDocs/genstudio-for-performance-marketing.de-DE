@@ -112,15 +112,15 @@ Jede Ansicht zeigt eine entsprechende Tabelle an, die Sie mithilfe von Keywords,
 
 ### Kampagnen
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Kampagnen ]_](campaigns.md) ist die Standardansicht und zeigt eine Liste der Details aktiver Kampagnen wie Ziele, Budget, Startdatum und Aktivität. Stellen Sie sicher, dass Sie [ein Kanalkonto verbinden](/help/user-guide/connectors/connect-channel.md), damit GenStudio for Performance Marketing Ihre statistischen Daten empfängt.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Kampagnen &#x200B;]_](campaigns.md) ist die Standardansicht und zeigt eine Liste der Details aktiver Kampagnen wie Ziele, Budget, Startdatum und Aktivität. Stellen Sie sicher, dass Sie [ein Kanalkonto verbinden](/help/user-guide/connectors/connect-channel.md), damit GenStudio for Performance Marketing Ihre statistischen Daten empfängt.
 
 ### Veröffentlichte Erlebnisse
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Veröffentlichte Erlebnisdetails ]_](published-experiences.md) konzentriert sich auf die Bewertung der Effektivität eines Erlebnisses. Die Ansicht [!UICONTROL Veröffentlichte Erlebnisse] ermöglicht es Ihnen, die Metriken eines Erlebnisses basierend auf seiner Platzierung innerhalb eines bestimmten Datumsbereichs zu analysieren. Durch Klicken auf einen_[!UICONTROL  Erlebnisnamen ]_können Sie die Leistungsmetriken des Erlebnisses, die Leistung nach Platzierung und die Attribute anzeigen.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Veröffentlichte Erlebnisdetails &#x200B;]_](published-experiences.md) konzentriert sich auf die Bewertung der Effektivität eines Erlebnisses. Die Ansicht [!UICONTROL Veröffentlichte Erlebnisse] ermöglicht es Ihnen, die Metriken eines Erlebnisses basierend auf seiner Platzierung innerhalb eines bestimmten Datumsbereichs zu analysieren. Durch Klicken auf einen&#x200B;_[!UICONTROL &#x200B; Erlebnisnamen &#x200B;]_&#x200B;können Sie die Leistungsmetriken des Erlebnisses, die Leistung nach Platzierung und die Attribute anzeigen.
 
 ### Medien
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Medien ]_](media.md) wurde entwickelt, um Ihnen bei der Analyse der Leistung von Kreativinhalten zu helfen. Sie können Medienattribute identifizieren, die zur Verbesserung einer ausgewählten Metrik beitragen, z. B. Klicks oder Impressions.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Medien &#x200B;]_](media.md) wurde entwickelt, um Ihnen bei der Analyse der Leistung von Kreativinhalten zu helfen. Sie können Medienattribute identifizieren, die zur Verbesserung einer ausgewählten Metrik beitragen, z. B. Klicks oder Impressions.
 
 Durch Klicken auf Medieninhalte erhalten Sie weitere Informationen zur Leistung über verschiedene Anzeigen und Anzeigenplatzierungen hinweg:
 
@@ -132,8 +132,8 @@ In der Ansicht mit den Mediendetails wird auf der linken Seite eine Miniaturansi
 
 _Medienattribute_ helfen bei der Identifizierung von Kreativinhalten anhand charakteristischer Details wie Farbe, Ton, Komposition (z. B. Betreff, Schriftarten, visuelle Elemente) und anderer Schlüsselkomponenten. Attribute sind häufig die am wenigsten gemessenen und analysierten Inhaltsinformationen.
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Attribute ]_](attributes.md) kann Ihnen dabei helfen, zu untersuchen und zu ermitteln, welche Attribute bei bestimmten Zielgruppen, Kanälen und Regionen eine bessere Leistung erzielen, und Sie dabei unterstützen, saisonale Trends hervorzuheben. Mit diesen Erkenntnissen können Sie leistungsstarke Attribute verwenden, um Varianten zu erstellen, eine bestimmte Zielgruppe anzusprechen oder mit verschiedenen Kampagnenstrategien zu experimentieren.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Attribute &#x200B;]_](attributes.md) kann Ihnen dabei helfen, zu untersuchen und zu ermitteln, welche Attribute bei bestimmten Zielgruppen, Kanälen und Regionen eine bessere Leistung erzielen, und Sie dabei unterstützen, saisonale Trends hervorzuheben. Mit diesen Erkenntnissen können Sie leistungsstarke Attribute verwenden, um Varianten zu erstellen, eine bestimmte Zielgruppe anzusprechen oder mit verschiedenen Kampagnenstrategien zu experimentieren.
 
 ### Anzeigen-Tags
 
-Die Ansicht [[!DNL Insights] _[!UICONTROL Anzeigen-Tags ]_](ad-tags.md) enthält eine Liste der Anzeigen für das Anzeigenkonto des verbundenen Kanals. Eine_ Anzeige _ist ein Werbe-Asset, das visuelle und interaktive Inhalte enthält, die im Rahmen einer Marketing-Kampagne an eine bestimmte Zielgruppe verteilt werden sollen.
+Die Ansicht [[!DNL Insights] _[!UICONTROL Anzeigen-Tags &#x200B;]_](ad-tags.md) enthält eine Liste der Anzeigen für das Anzeigenkonto des verbundenen Kanals. Eine_ Anzeige _ist ein Werbe-Asset, das visuelle und interaktive Inhalte enthält, die im Rahmen einer Marketing-Kampagne an eine bestimmte Zielgruppe verteilt werden sollen.

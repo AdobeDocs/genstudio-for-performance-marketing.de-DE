@@ -82,69 +82,132 @@ Editoren und Systemadministratoren haben vollen Zugriff auf [!DNL Create]. Siehe
 
 ## [!DNL Create]-Anwendungsfälle
 
-<table style="table-layout:fixed">
-<tr style="border: 0;">
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-email-experience.md">
-      <img alt="Neue Inhalte erstellen" src="../../assets/icons/icon-create.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-email-experience.md">
-         <strong>E-Mail-Erlebnis erstellen</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-meta-ad.md">
-      <img alt="Erstellen eines Meta-Anzeigen-Erlebnisses" src="../../assets/icons/icon-addContent.png" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-meta-ad.md">
-         <strong>Erstellen eines Meta-Anzeigen-Erlebnisses</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-linkedin.md">
-      <img alt="Erstellen Sie ein LinkedIn-Anzeigenerlebnis." src="../../assets/icons/icon-dataAnalytics.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-linkedin.md">
-         <strong>Erstellen eines LinkedIn-Anzeigen-Erlebnisses</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-display-ad.md">
-      <img alt="Erstellen eines Display-Anzeigen-Erlebnisses" src="../../assets/icons/icon-addTemplate.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-display-ad.md">
-         <strong>Anzeigen-Erlebnis erstellen</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-banner-experience.md">
-      <img alt="Erstellen eines Bannererlebnisses" src="../../assets/icons/icon-search.png" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-banner-experience.md">
-         <strong>Bannererlebnis erstellen</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/generate-assets.md">
-      <img alt="Bilder erstellen" src="../../assets/icons/icon-asset.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/generate-assets.md">
-         <strong>Bilder generieren</strong>
-         </a>
-      </div>
-   </td>
-</tr>
+<table style="table-layout:fixed">
+
+<tr style="border: 0;">
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-email-experience.md">
+
+      <img alt="Neue Inhalte erstellen" src="../../assets/icons/icon-create.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-email-experience.md">
+
+         <strong>E-Mail-Erlebnis erstellen</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-meta-ad.md">
+
+      <img alt="Erstellen eines Meta-Anzeigen-Erlebnisses" src="../../assets/icons/icon-addContent.png" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-meta-ad.md">
+
+         <strong>Erstellen eines Meta-Anzeigen-Erlebnisses</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-linkedin.md">
+
+      <img alt="Erstellen Sie ein LinkedIn-Anzeigenerlebnis." src="../../assets/icons/icon-dataAnalytics.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-linkedin.md">
+
+         <strong>Erstellen eines LinkedIn-Anzeigen-Erlebnisses</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-display-ad.md">
+
+      <img alt="Erstellen eines Display-Anzeigen-Erlebnisses" src="../../assets/icons/icon-addTemplate.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-display-ad.md">
+
+         <strong>Anzeigen-Erlebnis erstellen</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-banner-experience.md">
+
+      <img alt="Erstellen eines Bannererlebnisses" src="../../assets/icons/icon-search.png" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-banner-experience.md">
+
+         <strong>Bannererlebnis erstellen</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/generate-assets.md">
+
+      <img alt="Bilder erstellen" src="../../assets/icons/icon-asset.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/generate-assets.md">
+
+         <strong>Bilder generieren</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+</tr>
+
 </table>
 
 GenStudio for Performance Marketing ermöglicht es Marketing-Experten **„neue Marketing-Inhalte zu**. In diesem Anwendungsbeispiel verwenden Sie definierte [Richtlinien](/help/user-guide/guidelines/overview.md) und Inspirationsbilder, um die Erstellung von markenorientierten Inhalten zu unterstützen.
@@ -179,7 +242,7 @@ GenStudio for Performance Marketing führt für jede Variante [Inhaltsprüfungen
 
 ### Überprüfungen und Genehmigungen
 
-Fragen Sie während des Erstellungsprozesses mit der integrierten Funktion „Überprüfungen und Genehmigungen“ [ Überprüfungen und Kommentare ](/help/user-guide/approvals/overview.md) und erhalten Sie Genehmigungen.
+Fragen Sie während des Erstellungsprozesses mit der integrierten Funktion „Überprüfungen und Genehmigungen“ [&#x200B; Überprüfungen und Kommentare &#x200B;](/help/user-guide/approvals/overview.md) und erhalten Sie Genehmigungen.
 
 Nachdem Sie die Generierung von Inhaltsvarianten abgeschlossen haben, senden Sie Ihre Entwürfe zur Validierung an die Stakeholder, damit sie in [!DNL Content] gespeichert und in Marketing-Maßnahmen implementiert werden können.
 

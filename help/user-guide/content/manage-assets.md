@@ -70,7 +70,7 @@ Wenn bestimmte Filteroptionen nicht sichtbar sind, bedeutet dies, dass keine Vor
 
 **So suchen Sie nach wiederzuverwendenden Inhalten**:
 
-1. Wählen Sie in _[!DNL Content]_den Abschnitt **[!UICONTROL Assets]**aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Assets]**&#x200B;aus.
 
 1. Select erstellt ein Asset-Repository aus der Liste **[!UICONTROL Speicherort]** oder überprüft, ob das richtige Asset-Repository verwendet wird. `GenStudio assets` ist das Standard-Repository.
 
@@ -130,7 +130,7 @@ Beim Hinzufügen von Assets zu [!DNL Content] werden sie standardmäßig im Repo
 
 **Hinzufügen von Assets**:
 
-1. Klicken Sie in _[!DNL Content]_auf **[!UICONTROL Assets hinzufügen]**.
+1. Klicken Sie in _[!DNL Content]_&#x200B;auf **[!UICONTROL Assets hinzufügen]**.
 
 2. Legen Sie in der Ansicht _Genehmigte Assets hinzufügen_ eine oder mehrere Dateien in der Ablagefläche ab. Optional können Sie mit **[!UICONTROL Durchsuchen]** aus lokalen Dateien auswählen oder Dateien aus Dropbox oder Microsoft OneDrive importieren.
 
@@ -154,7 +154,7 @@ Beim Hinzufügen von Assets zu [!DNL Content] werden sie standardmäßig im Repo
 
 **Asset herunterladen**:
 
-1. Wählen Sie in _[!DNL Content]_ein Asset oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+1. Wählen Sie in _[!DNL Content]_&#x200B;ein Asset oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
 1. Klicken Sie in der Asset-Ansicht oben rechts auf das Symbol **[!UICONTROL Herunterladen]** (Pfeil nach unten).
 
@@ -164,7 +164,7 @@ Beim Hinzufügen von Assets zu [!DNL Content] werden sie standardmäßig im Repo
 
 **Asset löschen**:
 
-1. Wählen Sie in _[!DNL Content]_ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+1. Wählen Sie in _[!DNL Content]_&#x200B;ein Asset, ein Erlebnis oder eine Vorlage aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
 1. Klicken Sie in der Asset-Ansicht oben rechts auf **[!UICONTROL Löschen]** (Papierkorb).
 
@@ -184,7 +184,7 @@ Sie können ein oder mehrere genehmigte Erlebnisse zum Herunterladen in einem mi
 
 **Exportieren oder Herunterladen von Erlebnissen**:
 
-1. Wählen Sie in _[!DNL Content]_ein oder mehrere Erlebnisse aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;ein oder mehrere Erlebnisse aus.
 
    Links wird ein Banner mit der ausgewählten Anzahl von Erlebnissen und rechts Optionen zum [!UICONTROL Aktivieren], [!UICONTROL Herunterladen] oder [!UICONTROL Löschen] angezeigt.
 
@@ -217,7 +217,7 @@ Kriterien für das Verbessern von Bildern mit der Funktion [!DNL Edit in Adobe E
 
 **Asset mit Express bearbeiten**:
 
-1. Wählen Sie in _[!DNL Content]_ein Bild-Asset aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
+1. Wählen Sie in _[!DNL Content]_&#x200B;ein Bild-Asset aus. Durch Klicken auf ein Asset wird eine zielgerichtete Ansicht des Assets geöffnet.
 
 1. Klicken Sie in der Asset-Ansicht oben rechts auf das Symbol **[!UICONTROL In Adobe Express bearbeiten]**.
 

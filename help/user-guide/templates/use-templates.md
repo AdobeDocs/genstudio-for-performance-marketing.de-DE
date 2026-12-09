@@ -115,7 +115,7 @@ Bevor Sie eine Vorlage hochladen, stellen Sie sicher, dass sie vollständig vorb
 
 **So fügen Sie eine Vorlage hinzu**:
 
-1. Wählen Sie in _[!DNL Content]_den Abschnitt **[!UICONTROL HTML-Vorlagen]**in der oberen Leiste aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL HTML-Vorlagen]**&#x200B;in der oberen Leiste aus.
 
 1. Klicken Sie auf **[!UICONTROL + Vorlage hinzufügen]**.
 
@@ -171,7 +171,7 @@ Vorlagen können statische Dateien wie Symbole oder Logos enthalten. [Statischer
 
 **Aktualisieren der Vorlage**:
 
-1. Wählen Sie in _[!DNL Content]_den Abschnitt **[!UICONTROL Vorlagen]**aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Vorlagen]**&#x200B;aus.
 
 2. Klicken Sie auf eine Vorlage, um eine vollständige Ansicht und eine Liste der Details anzuzeigen.
 
@@ -183,11 +183,11 @@ Suchen und verwenden Sie eine vorhandene Vorlage in GenStudio for Performance Ma
 
 **So erstellen Sie ein Erlebnis mit einer Vorlage**:
 
-1. Wählen Sie in _[!DNL Content]_den Abschnitt **[!UICONTROL Vorlagen]**aus.
+1. Wählen Sie in _[!DNL Content]_&#x200B;den Abschnitt **[!UICONTROL Vorlagen]**&#x200B;aus.
 
 2. Klicken Sie auf eine Vorlage, um eine vollständige Ansicht und eine Liste der Details anzuzeigen.
 
-3. Klicken Sie oben rechts auf Erlebnis erstellen ]**(Pinsel) , um die Vorlage zu verwenden.**[!UICONTROL 
+3. Klicken Sie oben rechts auf Erlebnis erstellen **(Pinsel) , um die Vorlage zu verwenden.**
 
 4. Fahren Sie mit dem [Erstellen](/help/user-guide/create/overview.md#create-use-cases) eines Erlebnisses fort.
 
