@@ -85,9 +85,9 @@ Diese Versionshinweise enthalten die neuesten Aktualisierungen für GenStudio fo
 
 Mit der zustandsorientierten Generierung können Sie Inhalte in einer Konversation nacheinander verfeinern, anstatt jedes Mal mit einer neuen Eingabeaufforderung zu beginnen. Die Generierung speichert Ihre früheren Anweisungen und die Varianten, die Sie behalten, und wendet dann nur die gewünschte Änderung an.
 
-Der Sprachdruck speichert Kopien in Ihrer Markensprache auf Kanälen mit [!DNL Insights] wie LinkedIn und Meta. Sie können in einem Bild oder Video, das Sie auswählen, eine visuelle Quelltexte verwenden und in Ihrer Eingabeaufforderung eine Web-Seiten-URL als Referenzkontext hinzufügen.
+Der Sprachdruck speichert Kopien in Ihrer Markensprache auf Kanälen mit [!DNL Insights], z. B. LinkedIn und Meta. Sie können in einem Bild oder Video, das Sie auswählen, eine visuelle Quelltexte verwenden und in Ihrer Eingabeaufforderung eine Web-Seiten-URL als Referenzkontext hinzufügen.
 
-Weitere Informationen finden Sie unter [Erstellen und Verfeinern von Inhalten mit der statusbehafteten Generierung](/help/user-guide/create/stateful-generation.md).
+Weitere Informationen finden Sie unter [Erstellen und Verfeinern von Inhalten mit statusbehafteter Generierung](/help/user-guide/create/stateful-generation.md).
 
 ### Fehlerbehebungen und Verbesserungen
 

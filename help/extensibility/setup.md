@@ -20,14 +20,12 @@ role_v2:
     internal-label: Developer
 source-git-commit: e5011c95e9536d73b1f09d6bc76bb83f121573cd
 workflow-type: tm+mt
-source-wordcount: 338
+source-wordcount: '338'
 ht-degree: 7%
-
 ---
-
 # Erste Schritte beim Erstellen erweiterbarer Apps
 
-GenStudio for Performance Marketing _Add-ons_ sind die Adobe App Builder-Apps, die Sie erstellen, um die Produktfunktionen zu erweitern und die Inhaltserstellung und -validierung Ihres Unternehmens zu unterstützen. Im GenStudio-Ökosystem beziehen sich die Begriffe &quot;App Builder-Apps“, „Erweiterungen“ und „erweiterbare Apps“ alle auf Add-ons.
+GenStudio for Performance Marketing _Add-ons_ sind die Adobe App Builder-Apps, die Sie erstellen, um Produktfunktionen zu erweitern und so die Inhaltserstellung und -validierung Ihres Unternehmens zu unterstützen. Im GenStudio-Ökosystem beziehen sich die Begriffe &quot;App Builder-Apps“, „Erweiterungen“ und „erweiterbare Apps“ alle auf Add-ons.
 
 Das Add-on-Framework von GenStudio for Performance Marketing bietet Unternehmen Tools zur Integration ihrer eigenen Anforderungsprotokolle in den Workflow und die Validierung der Inhaltserstellung von GenStudio for Performance Marketing. Mit diesem Toolset können Entwickler benutzerdefinierte Apps oder Add-ons erstellen.
 
@@ -46,7 +44,7 @@ Die Erstellung von Add-ons umfasst die folgenden allgemeinen Aufgaben:
 
 ## Einrichten Ihrer Arbeitsumgebung
 
-Entwickler verwenden Adobe App Builder, um benutzerdefinierte Add-ons für GenStudio for Performance Marketing zu erstellen. Wenn Sie zum ersten Mal eine benutzerdefinierte App für ein Adobe Creative Experience-Produkt entwickeln, machen Sie sich mit dem Adobe App Builder-Framework vertraut. Tutorials und Diskussionen finden [&#128279;](https://developer.adobe.com/app-builder/docs/overview/) in der Dokumentation zu App Builder .
+Entwickler verwenden Adobe App Builder, um benutzerdefinierte Add-ons für GenStudio for Performance Marketing zu erstellen. Wenn Sie zum ersten Mal eine benutzerdefinierte App für ein Adobe Creative Experience-Produkt entwickeln, machen Sie sich mit dem Adobe App Builder-Framework vertraut. Tutorials und Diskussionen finden Sie in der Dokumentation zu [App Builder](https://developer.adobe.com/app-builder/docs/overview/).
 
 ### Tools für die Entwicklung
 
@@ -64,4 +62,4 @@ Die Add-on-Entwicklung umfasst die folgenden Tools und Ressourcen:
 
 Adobe App Builder ist standardmäßig in derselben IMS-Organisation aktiviert, in der GenStudio for Performance Marketing bereitgestellt wurde.
 
-Nachdem Sie Ihre Umgebung eingerichtet haben, können [ein App Builder-Projekt erstellen](create-project.md) und Ihre App erstellen.
+Nachdem Sie Ihre Umgebung eingerichtet haben, können Sie [ein App Builder-Projekt erstellen](create-project.md) und Ihre App erstellen.

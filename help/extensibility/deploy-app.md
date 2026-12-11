@@ -36,7 +36,7 @@ Das Ausführen der App bietet einen vorläufigen Schnappschuss des Verhaltens Ih
 
 ## Ausführen der App
 
-Ausführen der App in `https://localhost:9080`:
+Die App in `https://localhost:9080` ausführen:
 
 ```bash
 aio app run
@@ -62,7 +62,7 @@ Sie können die Erstellung und Bereitstellung Ihrer App erzwingen, ohne sie erne
 
 >[!NOTE]
 >
->Beim Erzwingen eines Builds und einer Bereitstellung wird die vorhandene Bereitstellung überschrieben. **Testen Sie Ihre App** gründlich in einer Testumgebung.
+>Beim Erzwingen eines Builds und einer Bereitstellung wird die vorhandene Bereitstellung überschrieben. **Testen Sie Ihre App** zuerst gründlich in einer Testumgebung.
 
 ```bash
 aio app build --force-build
@@ -84,7 +84,7 @@ Nach der Bereitstellung können Sie die neue App in GenStudio for Performance Ma
 
 ### Mit URL anzeigen
 
-Sehen Sie sich die neue App an, indem Sie der GenStudio for Performance Marketing-URL einen `query` hinzufügen:
+Sehen Sie sich die neue App an, indem Sie einen `query`-Parameter zur GenStudio for Performance Marketing-URL hinzufügen:
 
 ```txt
 https://experience.adobe.com/?ext=https://<my-deployed-add-on>.adobeio-static.net/index.html#/@<ims-org>/genstudio/create
@@ -95,8 +95,8 @@ https://experience.adobe.com/?ext=https://<my-deployed-add-on>.adobeio-static.ne
 Je nach dem Typ der bereitgestellten Erweiterung befinden sich neue Erweiterungen an verschiedenen Stellen in der Benutzeroberfläche. Die derzeit verfügbaren Erweiterungspunkte sind:
 
 * Compliance-Erweiterung, die Folgendes umfasst:
-  * [*Prompt-Erweiterungspunkte*](#find-prompt-extensions) mit denen Kunden zusätzlichen Kontext zur LLM-Generierung hinzufügen können, und
-  * [*Validierungs-Erweiterungspunkte*](#find-validation-extensions) mit denen Kunden den generierten Inhalt aus dem LLM überprüfen können. Die Validierung wird häufig mit einer sofortigen Erweiterung gepaart, um sicherzustellen, dass der mit einer verlängerten Eingabeaufforderung generierte Inhalt den Kundenanforderungen entspricht (z. B. Ansprüche auf medizinische Medikamente oder rechtliche Vorschriften)
+  * [*Eingabeaufforderungs-Erweiterungspunkte*](#find-prompt-extensions), mit denen Kunden zusätzlichen Kontext zur LLM-Generierung hinzufügen können, und
+  * [*Validierungs-Erweiterungspunkte*](#find-validation-extensions), mit denen Kunden den generierten Inhalt aus dem LLM validieren können. Die Validierung wird häufig mit einer sofortigen Erweiterung gepaart, um sicherzustellen, dass der mit einer verlängerten Eingabeaufforderung generierte Inhalt den Kundenanforderungen entspricht (z. B. Ansprüche auf medizinische Medikamente oder rechtliche Vorschriften)
 * [Erweiterung für Digital Asset Management (DAM)](#find-dam-extensions)
 * [Vorlagenerweiterung](#find-template-extensions)
 * [Übersetzungs-Erweiterung](#find-translation-extensions)
@@ -104,13 +104,13 @@ Je nach dem Typ der bereitgestellten Erweiterung befinden sich neue Erweiterunge
 
 ### Prompt-Erweiterungen suchen
 
-Eingabeaufforderungserweiterungen finden Sie im Dropdown **Menü „Add** ons“ im **Parameter** einer Vorlage.
+Eingabeaufforderungserweiterungen finden Sie im Dropdown-Menü **Add-ons** im Abschnitt **Parameter** einer Vorlage.
 
-![Prompt-Erweiterungen](./select-prompt-ext.png){width="600" zoomable="yes"}
+![Erweiterungen der Eingabeaufforderung](./select-prompt-ext.png){width="600" zoomable="yes"}
 
 Das Add-On-Dialogfeld wird geöffnet. Darin können Sie den zusätzlichen Kontext auswählen, der für die LLM-Generierung hinzugefügt werden soll.
 
-![Dropdown-Liste „Eingabeaufforderungserweiterung“](./select-prompt-dropdown.png){width="600" zoomable="yes"}
+![Dropdown-Liste „Erweiterung auffordern“](./select-prompt-dropdown.png){width="600" zoomable="yes"}
 
 ### Validierungserweiterungen suchen
 
@@ -122,19 +122,19 @@ Führen Sie die ausgewählte Erweiterung aus, um den generierten Inhalt zu valid
 
 ![Gültige Validierung](./validation-valid.png){width="600" zoomable="yes"}
 
-Wenn Fehler auftreten, können Sie die Erweiterung verwenden, um die Kopie der Erlebnisse programmgesteuert zu aktualisieren. Durch Klicken auf **[!UICONTROL Kopieren]** wird der vorgeschlagene Text in die Zwischenablage kopiert. Durch Klicken auf **[!UICONTROL Anwenden]**-Schaltfläche wird der Text auf ein bestimmtes Textfeld im generierten Erlebnis angewendet.
+Wenn Fehler auftreten, können Sie die Erweiterung verwenden, um die Kopie der Erlebnisse programmgesteuert zu aktualisieren. Durch Klicken auf die Schaltfläche **[!UICONTROL Kopieren]** wird der vorgeschlagene Text in die Zwischenablage kopiert. Durch Klicken auf die Schaltfläche **[!UICONTROL Anwenden]** wird der Text auf ein bestimmtes Textfeld im generierten Erlebnis angewendet.
 
-![Ein Validierungsfehler, der die Schaltflächen Kopieren und Anwenden anzeigt](./validation-copy-apply.png){width="600" zoomable="yes"}
+![Validierungsfehler bei Anzeige der Schaltflächen „Kopieren“ und „Anwenden“](./validation-copy-apply.png){width="600" zoomable="yes"}
 
 ### DAM-Erweiterungen suchen
 
-DAM-Erweiterungen (Digital Asset Management) werden gefunden, wenn Sie im Abschnitt **Parameter** einer Vorlage Inhalte auswählen. Unten im Dropdown-Menü **Speicherort auswählen** finden Sie Add-ons.
+DAM-Erweiterungen (Digital Asset Management) werden gefunden, wenn Sie im Abschnitt **Parameter** einer Vorlage Inhalte auswählen. Unten im Dropdown-Menü **Select-Standort** finden Sie Add-ons.
 
 ![DAM-Erweiterungen](./dam-ext.png){width="600" zoomable="yes"}
 
 ### Vorlagenerweiterungen suchen
 
-Vorlagenerweiterungen finden Sie auf der Registerkarte **Externe Vorlagenanwendung** bei der Auswahl einer Vorlage. Diese Registerkarte wird nur angezeigt, wenn Vorlagen-Apps ausgewählt werden können.
+Vorlagenerweiterungen befinden sich bei der Auswahl einer Vorlage auf der Registerkarte **Externe Vorlagen-App**. Diese Registerkarte wird nur angezeigt, wenn Vorlagen-Apps ausgewählt werden können.
 
 ![Vorlagenerweiterungen](./template-ext.png){width="600" zoomable="yes"}
 
@@ -147,20 +147,20 @@ Wenn die Erweiterung registriert ist, wird der bereitgestellte Übersetzungs-Ser
 
 ### Inhaltsfragmenterweiterung suchen
 
-Die Inhaltsfragment-Erweiterung in [!DNL GenStudio for Performance Marketing] ersetzt Text in generierten E-Mail-Erlebnissen auf der [!DNL Create]-Arbeitsfläche durch Einträge aus einem verbundenen Drittanbieter-Repository (3P). Nachdem Sie die Erweiterung konfiguriert und bereitgestellt haben, tauschen Sie die Kopie aus der Arbeitsfläche aus, ohne den Workflow verlassen zu müssen.
+Die Inhaltsfragment-Erweiterung in [!DNL GenStudio for Performance Marketing] ersetzt Text in generierten E-Mail-Erlebnissen auf der Arbeitsfläche [!DNL Create] durch Einträge aus einem verbundenen Drittanbieter-Repository (3P). Nachdem Sie die Erweiterung konfiguriert und bereitgestellt haben, tauschen Sie die Kopie aus der Arbeitsfläche aus, ohne den Workflow verlassen zu müssen.
 
 >[!NOTE]
 >
->Der Austausch von Inhaltsfragmenterweiterungen ist heute für E **Mail**-Erlebnisse auf der Arbeitsfläche verfügbar. **Horizon**-Channel-Support ist in Kürze verfügbar.
+>Der Austausch von Inhaltsfragmenterweiterungen ist heute für **E-Mail**-Erlebnisse auf der Arbeitsfläche verfügbar. Der **Channel-Support für Horizont** wird in Kürze verfügbar sein.
 
 **So tauschen Sie Text mithilfe der Inhaltsfragment-Erweiterung aus**:
 
 1. Klicken Sie auf der Arbeitsfläche in einer generierten E-Mail-Variante auf ein bearbeitbares Textfeld.
-1. Klicken Sie **[!UICONTROL Wechseln]**.
+1. Klicken Sie auf **[!UICONTROL Austausch]**.
    ![Text austauschen](./subject-line-swap.png){width="400" zoomable="yes"}
-1. Wählen Sie das Repository eines Drittanbieters aus. Ihr Unternehmen steuert, welche Repositorys angezeigt werden und wie sich die Repository-Benutzeroberfläche verhält.
-1. Wählen Sie den Anspruch aus, den Sie als Ersatztext für das Feld verwenden möchten.
+1. Select - Ihr Drittanbieter-Repository. Ihr Unternehmen steuert, welche Repositorys angezeigt werden und wie sich die Repository-Benutzeroberfläche verhält.
+1. Select : Der Anspruch, den Sie als Ersatztext für das Feld verwenden möchten.
 
-Wenn Sie mit Ihrem Add-on zufrieden sind, können Sie es ohne den `query` verteilen.
+Wenn Sie mit Ihrem Add-on zufrieden sind, können Sie es ohne den Parameter `query` verteilen.
 
-Jetzt können Sie [Ihre App verteilen](distribute-app.md).
+Jetzt können Sie Ihre App [verteilen](distribute-app.md).
