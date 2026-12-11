@@ -42,9 +42,9 @@ ht-degree: 1%
 ---
 # E-Mail-Erfahrungen
 
-Mit Adobe GenStudio for Performance Marketing können Sie generative KI verwenden, um die [Erstellung wirkungsvoller E-Mail-Erlebnisse](/help/user-guide/create/create-email-experience.md) zu optimieren.
+Mit Adobe GenStudio for Performance Marketing können Sie die [Erstellung wirkungsvoller E-Mail-Erlebnisse](/help/user-guide/create/create-email-experience.md) mit generativer KI optimieren.
 
-[!DNL Create] ermöglicht es modernen Marketing-Experten, [Richtlinien](/help/user-guide/guidelines/overview.md) Bild-Assets und eine [gut gestaltete Eingabeaufforderung](/help/user-guide/effective-prompts.md) zu verwenden, um schnell [markenorientierte E-Mail-Erlebnisse zu erstellen](/help/user-guide/create/create-email-experience.md).
+[!DNL Create] ermöglicht es modernen Marketing-Experten, [Richtlinien](/help/user-guide/guidelines/overview.md), Bild-Assets und eine [gut gestaltete Eingabeaufforderung](/help/user-guide/effective-prompts.md) zu verwenden, um schnell [markenorientierte E-Mail-Erlebnisse zu erstellen](/help/user-guide/create/create-email-experience.md).
 
 Beim Generieren von E-Mail-Erlebnissen werden vier Varianten erstellt und auf der Arbeitsfläche angezeigt.
 
@@ -67,7 +67,7 @@ Content creators and marketers can produce brand-consistent email experiences in
 
 ## E-Mails mit mehreren Abschnitten
 
-E-Mail-Erlebnisse können mehrere Abschnitte enthalten, sodass sie vollständig an Ihre Marke und Ihre Ziele angepasst werden können. [Auswählen [!DNL Products]  und visuelle Assets für jeden Abschnitt](/help/user-guide/create/create-email-experience.md#add-parameters) und verwenden Sie [strukturierte Aufforderungen](/help/user-guide/effective-prompts.md#structured-prompts), um eindeutige Inhalte zu erstellen. Jeder Abschnitt unterstützt ein visuelles Asset.
+E-Mail-Erlebnisse können mehrere Abschnitte enthalten, sodass sie vollständig an Ihre Marke und Ihre Ziele angepasst werden können. [Select [!DNL Products] und visuelle Assets für jeden Abschnitt](/help/user-guide/create/create-email-experience.md#add-parameters) und verwenden [strukturierte Eingabeaufforderungen](/help/user-guide/effective-prompts.md#structured-prompts), um eindeutige Inhalte zu erstellen. Jeder Abschnitt unterstützt ein visuelles Asset.
 
 Unter [Anpassen von Vorlagen mit Abschnitten](/help/user-guide/templates/customize-template.md#sections-or-groups) erfahren Sie, wie Sie eine Vorlage mit mehreren Abschnitten erstellen.
 
@@ -86,7 +86,7 @@ Jedes Feld und jeder Abschnitt von E-Mail-Erlebnissen wird schrittweise in diese
 1. Textkörper der E-Mail für nachfolgende Abschnitte (für E-Mails mit mehreren Abschnitten)
 1. Markenvalidierung
 
-   Markenvalidierung und Inhaltsprüfung werden durchgeführt und die Zusammenfassung [_Inhaltsprüfung_ wird &#x200B;](/help/user-guide/guidelines/brand-validation.md#content-check-summary) jede Variante ausgefüllt.
+   Die Markenvalidierung und die Inhaltsüberprüfung werden durchgeführt, und für jede Variante wird die Zusammenfassung der [_Inhaltsüberprüfung_](/help/user-guide/guidelines/brand-validation.md#content-check-summary) ausgefüllt.
 
 ## Zeichenanzahl
 
@@ -98,14 +98,14 @@ Nachdem Sie einen Satz von E-Mail-Varianten erstellt haben, können Sie die für
 
 >[!NOTE]
 >
->Der Austausch von Inhaltsfragmenten ist heute für E **Mail**-Erlebnisse auf der Arbeitsfläche verfügbar. **Horizon**-Channel-Support ist in Kürze verfügbar.
+>Der Austausch von Inhaltsfragmenten ist heute für **E-Mail**-Erlebnisse auf der Arbeitsfläche verfügbar. Der **Channel-Support für Horizont** wird in Kürze verfügbar sein.
 
-E-Mail-Inhalte von Unternehmen benötigen häufig sowohl neu generierte Kopien als auch genehmigte Modulbausteine (z. B. Haftungsausschlüsse, Sicherheitssprache, Angebote und regulierte Ansprüche) sowie Inhalte, die Sie für Vorlagen gestalten. Teams, die modulare Inhalte in [!DNL Adobe Experience Manager] speichern, können diese Inhalte finden und austauschen, um sie in E-Mail-Erlebnissen zu verwenden, ohne [!DNL GenStudio for Performance Marketing] verlassen zu müssen. Dies kann für Folgendes nützlich sein:
+E-Mail-Inhalte von Unternehmen benötigen häufig sowohl neu generierte Kopien als auch genehmigte Modulbausteine (z. B. Haftungsausschlüsse, Sicherheitssprache, Angebote und regulierte Ansprüche) sowie Inhalte, die Sie für Vorlagen gestalten. Teams, die modulare Inhalte in [!DNL Adobe Experience Manager] speichern, können diese Inhalte suchen und austauschen, um sie in E-Mail-Erlebnissen zu verwenden, ohne [!DNL GenStudio for Performance Marketing] verlassen zu müssen. Dies kann für Folgendes nützlich sein:
 
 * **Compliance-bewusster Inhalt:** KI kann kreative Slots füllen, während Compliance-genehmigte Fragmente injizierbare Slots ersetzen. Gesperrte rechtliche Bereiche bleiben durch den Export unverändert.
-* **Wiederverwendbare genehmigte Inhaltskomponenten:** genehmigten Überschriften, regionalen Haftungsausschlüssen oder Produktbeschreibungen können das Aufzeichnungssystem in [!DNL Adobe Experience Manager] bleiben, während Autoren sie ohne Umgehungslösungen durch Kopieren und Einfügen in Varianten abrufen.
+* **Wiederverwendbare genehmigte Inhaltskomponenten:** Genehmigte Überschriften, regionale Haftungsausschlüsse oder Produktbeschreibungen können das Aufzeichnungssystem in [!DNL Adobe Experience Manager] bleiben, während Autoren sie ohne Umgehungslösungen durch Kopieren und Einfügen in Varianten abrufen.
 
-Ersteller stellen Erlebnisse auf der Arbeitsfläche zusammen; Marken- und Compliance-Teams halten Genehmigungs-Workflows in [!DNL Adobe Experience Manager]; IT- und Integrations-Teams verbinden Repositorys und Berechtigungen, die Ihr Unternehmen benötigt.
+Ersteller stellen Erlebnisse auf der Arbeitsfläche zusammen; Marken- und Compliance-Teams führen Genehmigungs-Workflows in [!DNL Adobe Experience Manager] durch; IT- und Integrations-Teams verbinden Repositorys und Berechtigungen, die Ihre Organisation benötigt.
 
 ![Austausch von Inhaltsfragmenten](./cf-swap.png){width="500" zoomable="yes"}
 
@@ -117,8 +117,8 @@ Wenn Ihr Unternehmen den Austausch von Inhaltsfragmenten aktiviert, können Sie 
 * Vorschau eines Fragments, bevor es Feldtext ersetzt.
 * Übertragen einer Fragmentauswahl auf alle Varianten in einer Aktion.
 
-![Bereich der Inhaltsfragmente-Benutzeroberfläche](./cf-pane.png){width="500" zoomable="yes"}
+![Benutzeroberflächenbereich für Inhaltsfragmente](./cf-pane.png){width="500" zoomable="yes"}
 
-Ihr Unternehmen wählt aus, welche Inhaltsfragmentquellen und Repositorys verfügbar sind. Unter [Inhaltsfragmenterweiterung suchen](/help/extensibility/deploy-app.md#find-content-fragment-extension) erfahren Sie, wie Admins Quellen konfigurieren und wie Autoren Kopien von der Arbeitsfläche mit **[!UICONTROL Swap)]**.
+Ihr Unternehmen wählt aus, welche Inhaltsfragmentquellen und Repositorys verfügbar sind. Unter [Inhaltsfragmenterweiterung suchen](/help/extensibility/deploy-app.md#find-content-fragment-extension) finden Sie, wie Admins Quellen konfigurieren und wie Autoren die Kopie auf der Arbeitsfläche mit **[!UICONTROL Austausch]** austauschen.
 
 Sie können ein genehmigtes E-Mail-Erlebnis auf der HTML-Arbeitsfläche auch in mehrere Sprachen übersetzen. Siehe [Übersetzen und Lokalisieren von Erlebnissen](/help/user-guide/create/translate-experiences.md).
